@@ -1,0 +1,1354 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Generic="System.Collections.Generic">
+  <Asset Type="Generic:Dictionary[int,TactileLibrary.Data_Actor]">
+    <Item>
+      <Key>0</Key>
+      <Value>
+        <Id>0</Id>
+        <Name>New Actor</Name>
+        <Description>You shouldn't be able to select
+this unit. Report this to the devs!</Description>
+        <ClassId>27</ClassId>
+        <Level>8</Level>
+        <BaseStats>25 5 5 5 5 5 5 5</BaseStats>
+        <Growths>50 25 25 25 25 25 25</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>None</Affinity>
+        <Items>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>1</Key>
+      <Value>
+        <Id>1</Id>
+        <Name>Uther</Name>
+        <Description>Absent Prince of Ostia. Rebellious
+and rough-edged, but loyal.</Description>
+        <ClassId>96</ClassId>
+        <Level>1</Level>
+        <BaseStats>32 7 6 5 5 8 4 11</BaseStats>
+        <Growths>95 45 40 45 45 50 25</Growths>
+        <WLvl>31 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Anima</Affinity>
+        <Items>
+          <Item>0 20 45</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>UtherMarcus</Item>
+          <Item>UtherEiry</Item>
+          <Item>UtherLenny</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>2</Key>
+      <Value>
+        <Id>2</Id>
+        <Name>Marcus</Name>
+        <Description>Promising young knight of Pherae.
+Uncertain, but brave and clever.</Description>
+        <ClassId>3</ClassId>
+        <Level>6</Level>
+        <BaseStats>28 7 6 5 5 6 2 7</BaseStats>
+        <Growths>75 35 40 30 35 35 35</Growths>
+        <WLvl>0 1 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Ice</Affinity>
+        <Items>
+          <Item>0 31 -1</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>UtherMarcus</Item>
+          <Item>MarcusDora</Item>
+          <Item>MarcusEagler</Item>
+          <Item>MarcusAugustus</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>3</Key>
+      <Value>
+        <Id>3</Id>
+        <Name>Harken</Name>
+        <Description>A roaming soldier with no liege,
+nursing fresh emotional wounds.</Description>
+        <ClassId>1</ClassId>
+        <Level>2</Level>
+        <BaseStats>27 9 4 5 3 2 0 5</BaseStats>
+        <Growths>75 35 50 40 40 35 30</Growths>
+        <WLvl>31 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 3 46</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>KenDora</Item>
+          <Item>KenFargus</Item>
+          <Item>KenChester</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>4</Key>
+      <Value>
+        <Id>4</Id>
+        <Name>Isadora</Name>
+        <Description>An apprentice knight of Pherae.
+Fiery, cunning, and romantic.</Description>
+        <ClassId>2</ClassId>
+        <Level>1</Level>
+        <BaseStats>25 4 5 8 5 3 2 4</BaseStats>
+        <Growths>55 30 30 30 50 30 45</Growths>
+        <WLvl>1 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>3</Gender>
+        <Affinity>Dark</Affinity>
+        <Items>
+          <Item>0 2 25</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>MarcusDora</Item>
+          <Item>KenDora</Item>
+          <Item>DoraAbelia</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>5</Key>
+      <Value>
+        <Id>5</Id>
+        <Name>Eagler</Name>
+        <Description>A Knight of Caelin. A fatherly man
+with firm values and strict codes.</Description>
+        <ClassId>70</ClassId>
+        <Level>1</Level>
+        <BaseStats>40 10 10 9 6 12 4 12</BaseStats>
+        <Growths>70 60 40 45 20 70 40</Growths>
+        <WLvl>121 181 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Anima</Affinity>
+        <Items>
+          <Item>0 43 25</Item>
+          <Item>0 3 46</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>MarcusEagler</Item>
+          <Item>EaglerMaddy</Item>
+          <Item>EaglerToni</Item>
+          <Item>EaglerHassar</Item>
+          <Item>EaglerWallace</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>6</Key>
+      <Value>
+        <Id>6</Id>
+        <Name>Madelyn</Name>
+        <Description>Daughter of Marquess Caelin.
+Blind to the evils of the world.</Description>
+        <ClassId>11</ClassId>
+        <Level>1</Level>
+        <BaseStats>24 3 2 6 8 2 5 4</BaseStats>
+        <Growths>70 55 35 40 60 25 60</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 0 1 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 167 30</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>EaglerMaddy</Item>
+          <Item>MaddyHassar</Item>
+          <Item>MaddyWallace</Item>
+          <Item>MaddyRoeis</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>7</Key>
+      <Value>
+        <Id>7</Id>
+        <Name>Toni</Name>
+        <Description>A girl of Sacaean and Lycian birth.
+A little tomboyish and snarky.</Description>
+        <ClassId>7</ClassId>
+        <Level>6</Level>
+        <BaseStats>23 5 8 9 4 3 1 6</BaseStats>
+        <Growths>55 30 35 35 55 40 35</Growths>
+        <WLvl>0 0 0 71 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Dark</Affinity>
+        <Items>
+          <Item>0 82 25</Item>
+          <Item>0 85 30</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>EaglerToni</Item>
+          <Item>ToniCybil</Item>
+          <Item>ToniBennet</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>8</Key>
+      <Value>
+        <Id>8</Id>
+        <Name>Hassar</Name>
+        <Description>A horseman of the Lorca. Working
+as a sellsword to escape his past.</Description>
+        <ClassId>29</ClassId>
+        <Level>3</Level>
+        <BaseStats>29 7 8 9 5 5 2 8</BaseStats>
+        <Growths>90 35 50 50 60 35 35</Growths>
+        <WLvl>0 0 0 31 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>2</Gender>
+        <Affinity>Water</Affinity>
+        <Items>
+          <Item>0 93 40</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>EaglerHassar</Item>
+          <Item>MaddyHassar</Item>
+          <Item>HassarCybil</Item>
+          <Item>HassarWallace</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>9</Key>
+      <Value>
+        <Id>9</Id>
+        <Name>Cybil</Name>
+        <Description>An Ilian mercenary. A hard and
+sensible girl with an empty smile.</Description>
+        <ClassId>4</ClassId>
+        <Level>5</Level>
+        <BaseStats>24 5 7 8 4 4 6 4</BaseStats>
+        <Growths>45 25 45 45 50 25 45</Growths>
+        <WLvl>0 1 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Earth</Affinity>
+        <Items>
+          <Item>0 32 25</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>ToniCybil</Item>
+          <Item>HassarCybil</Item>
+          <Item>CybilMagnus</Item>
+          <Item>CybilAugustus</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>10</Key>
+      <Value>
+        <Id>10</Id>
+        <Name>Magnus</Name>
+        <Description>A wily ex-criminal who discovered
+his magical talent only recently.</Description>
+        <ClassId>8</ClassId>
+        <Level>8</Level>
+        <BaseStats>31 8 7 6 4 8 6 7</BaseStats>
+        <Growths>75 40 30 35 30 35 45</Growths>
+        <WLvl>0 0 0 0 1 31 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Wind</Affinity>
+        <Items>
+          <Item>0 111 40</Item>
+          <Item>1 51 1</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>CybilMagnus</Item>
+          <Item>MagnusEiry</Item>
+          <Item>MagnusFargus</Item>
+          <Item>MagnusWallace</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>11</Key>
+      <Value>
+        <Id>11</Id>
+        <Name>Eiry</Name>
+        <Description>A prodigious sorceress from Etruria's 
+magic bureau. Steeped in infamy.</Description>
+        <ClassId>10</ClassId>
+        <Level>4</Level>
+        <BaseStats>25 9 6 10 10 2 9 3</BaseStats>
+        <Growths>55 35 15 10 35 30 30</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 31 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Thunder</Affinity>
+        <Items>
+          <Item>0 141 40</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>UtherEiry</Item>
+          <Item>MagnusEiry</Item>
+          <Item>EiryLenny</Item>
+          <Item>EiryHyde</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>12</Key>
+      <Value>
+        <Id>12</Id>
+        <Name>Augustus</Name>
+        <Description>An Ostian quartermaster and
+engineer. Fiercely diligent.</Description>
+        <ClassId>106</ClassId>
+        <Level>1</Level>
+        <BaseStats>25 0 0 8 12 7 2 25</BaseStats>
+        <Growths>95 0 5 60 60 40 20</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Light</Affinity>
+        <Items>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>MarcusAugustus</Item>
+          <Item>CybilAugustus</Item>
+          <Item>AugustusLenny</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>13</Key>
+      <Value>
+        <Id>13</Id>
+        <Name>Leonard</Name>
+        <Description>A bored aristocrat who trades in
+information. Curious sense of style.</Description>
+        <ClassId>17</ClassId>
+        <Level>7</Level>
+        <BaseStats>33 7 10 14 8 6 5 6</BaseStats>
+        <Growths>40 35 55 45 40 25 40</Growths>
+        <WLvl>31 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Water</Affinity>
+        <Items>
+          <Item>0 3 46</Item>
+          <Item>1 14 15</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>UtherLenny</Item>
+          <Item>EiryLenny</Item>
+          <Item>AugustusLenny</Item>
+          <Item>LennyRoeis</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>14</Key>
+      <Value>
+        <Id>14</Id>
+        <Name>Bennet</Name>
+        <Description>A common soldier of Tuscana.
+Good-humored, but stoic.</Description>
+        <ClassId>22</ClassId>
+        <Level>10</Level>
+        <BaseStats>38 10 12 13 7 12 5 9</BaseStats>
+        <Growths>75 35 45 35 35 40 25</Growths>
+        <WLvl>0 71 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Earth</Affinity>
+        <Items>
+          <Item>0 42 20</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>ToniBennet</Item>
+          <Item>BennetFargus</Item>
+          <Item>BennetChester</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>15</Key>
+      <Value>
+        <Id>15</Id>
+        <Name>Wallace</Name>
+        <Description>Caelin's self-proclaimed "master
+of discipline". Gallant, if naught else.</Description>
+        <ClassId>34</ClassId>
+        <Level>13</Level>
+        <BaseStats>44 15 10 10 9 16 3 13</BaseStats>
+        <Growths>120 40 35 15 55 60 50</Growths>
+        <WLvl>0 121 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Thunder</Affinity>
+        <Items>
+          <Item>0 39 35</Item>
+          <Item>0 40 18</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>EaglerWallace</Item>
+          <Item>MaddyWallace</Item>
+          <Item>HassarWallace</Item>
+          <Item>MagnusWallace</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>16</Key>
+      <Value>
+        <Id>16</Id>
+        <Name>Abelia</Name>
+        <Description>An embittered aristocrat turned
+savage knight. Implacably polite.</Description>
+        <ClassId>31</ClassId>
+        <Level>14</Level>
+        <BaseStats>37 15 10 11 12 9 6 8</BaseStats>
+        <Growths>80 45 25 35 45 30 20</Growths>
+        <WLvl>0 71 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 54 20</Item>
+          <Item>0 34 20</Item>
+          <Item>1 27 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>DoraAbelia</Item>
+          <Item>AbeliaChester</Item>
+          <Item>AbeliaHyde</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>17</Key>
+      <Value>
+        <Id>17</Id>
+        <Name>Chester</Name>
+        <Description>A poet and knight, more skilled
+at the former than the latter.</Description>
+        <ClassId>32</ClassId>
+        <Level>14</Level>
+        <BaseStats>43 10 13 14 4 14 5 8</BaseStats>
+        <Growths>80 25 45 50 30 25 25</Growths>
+        <WLvl>71 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Earth</Affinity>
+        <Items>
+          <Item>0 8 30</Item>
+          <Item>1 1 5</Item>
+          <Item>1 23 1</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>KenChester</Item>
+          <Item>BennetChester</Item>
+          <Item>AbeliaChester</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>18</Key>
+      <Value>
+        <Id>18</Id>
+        <Name>Roeis</Name>
+        <Description>A man of unspeakable power,
+dangerously inept in its use.</Description>
+        <ClassId>84</ClassId>
+        <Level>5</Level>
+        <BaseStats>42 16 12 6 14 12 14 13</BaseStats>
+        <Growths>55 50 35 15 45 70 40</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 121 71 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Wind</Affinity>
+        <Items>
+          <Item>0 143 25</Item>
+          <Item>0 152 20</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>MaddyRoeis</Item>
+          <Item>LennyRoeis</Item>
+          <Item>RoeisHyde</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>19</Key>
+      <Value>
+        <Id>19</Id>
+        <Name>Hyde</Name>
+        <Description>Witch-hunter and inquisitor. Trained
+in torture, poison, and philosophy.</Description>
+        <ClassId>47</ClassId>
+        <Level>10</Level>
+        <BaseStats>40 11 14 11 12 9 10 10</BaseStats>
+        <Growths>60 50 30 20 40 35 40</Growths>
+        <WLvl>0 0 0 0 0 0 0 121 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 133 25</Item>
+          <Item>1 3 3</Item>
+          <Item>1 42 1</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>EiryHyde</Item>
+          <Item>AbeliaHyde</Item>
+          <Item>RoeisHyde</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>20</Key>
+      <Value>
+        <Id>20</Id>
+        <Name>Fargus</Name>
+        <Description>A captain with neither boat nor
+crew. Brighter than he appears.</Description>
+        <ClassId>49</ClassId>
+        <Level>9</Level>
+        <BaseStats>38 14 8 9 5 9 8 12</BaseStats>
+        <Growths>60 35 35 30 35 25 30</Growths>
+        <WLvl>0 0 71 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Thunder</Affinity>
+        <Items>
+          <Item>0 59 45</Item>
+          <Item>0 60 20</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>KenFargus</Item>
+          <Item>MagnusFargus</Item>
+          <Item>BennetFargus</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>26</Key>
+      <Value>
+        <Id>26</Id>
+        <Name>Tristan</Name>
+        <Description>The last hope of his people, charged
+with uniting Elibe against its doom.</Description>
+        <ClassId>98</ClassId>
+        <Level>5</Level>
+        <BaseStats>28 10 8 11 7 5 2 9</BaseStats>
+        <Growths>75 50 50 55 50 35 15</Growths>
+        <WLvl>0 0 1 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Earth</Affinity>
+        <Items>
+          <Item>0 74 40</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>TristanCeleste</Item>
+          <Item>TristanReno</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>27</Key>
+      <Value>
+        <Id>27</Id>
+        <Name>Celeste</Name>
+        <Description>The somewhat belligerent leader
+of the Grey Drake mercenary band.</Description>
+        <ClassId>35</ClassId>
+        <Level>8</Level>
+        <BaseStats>39 10 8 6 5 10 7 11</BaseStats>
+        <Growths>95 45 45 40 40 60 35</Growths>
+        <WLvl>71 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Ice</Affinity>
+        <Items>
+          <Item>0 8 30</Item>
+          <Item>1 73 -1</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>TristanCeleste</Item>
+          <Item>CelesteShen</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>28</Key>
+      <Value>
+        <Id>28</Id>
+        <Name>Shen</Name>
+        <Description>A blind man from Etruria's streets
+whose training helps him to fight.</Description>
+        <ClassId>6</ClassId>
+        <Level>6</Level>
+        <BaseStats>32 6 4 9 8 7 2 9</BaseStats>
+        <Growths>65 35 30 25 45 40 20</Growths>
+        <WLvl>0 0 1 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Light</Affinity>
+        <Items>
+          <Item>0 57 25</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>CelesteShen</Item>
+          <Item>ShenGado</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>29</Key>
+      <Value>
+        <Id>29</Id>
+        <Name>Gado</Name>
+        <Description>An overgrown orphan from Etruria
+with a big heart and a bigger grin.</Description>
+        <ClassId>5</ClassId>
+        <Level>4</Level>
+        <BaseStats>36 9 8 6 4 2 4 10</BaseStats>
+        <Growths>90 35 40 25 40 25 25</Growths>
+        <WLvl>0 0 71 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Thunder</Affinity>
+        <Items>
+          <Item>0 77 0</Item>
+          <Item>1 1 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>ShenGado</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>30</Key>
+      <Value>
+        <Id>30</Id>
+        <Name>Reno</Name>
+        <Description>An exile from the secret city of
+Arcadia, and Tristan's close friend.</Description>
+        <ClassId>9</ClassId>
+        <Level>5</Level>
+        <BaseStats>26 6 10 8 8 1 6 5</BaseStats>
+        <Growths>60 30 40 35 50 20 30</Growths>
+        <WLvl>0 0 0 0 0 0 0 1 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Ice</Affinity>
+        <Items>
+          <Item>0 131 40</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>TristanReno</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>41</Key>
+      <Value>
+        <Id>41</Id>
+        <Name>Eliza</Name>
+        <Description>Scion of a noble house of Ilia and
+commander of the "Silent Hunters".</Description>
+        <ClassId>100</ClassId>
+        <Level>8</Level>
+        <BaseStats>37 10 8 10 4 8 7 8</BaseStats>
+        <Growths>80 40 45 45 45 55 35</Growths>
+        <WLvl>0 31 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Dark</Affinity>
+        <Items>
+          <Item>0 50 35</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>ElizaBrendan</Item>
+          <Item>ElizaMelanie</Item>
+          <Item>ElizaWilliam</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>42</Key>
+      <Value>
+        <Id>42</Id>
+        <Name>Brendan</Name>
+        <Description>The last Reed, retired from
+the defunct "free companies".</Description>
+        <ClassId>63</ClassId>
+        <Level>1</Level>
+        <BaseStats>46 15 7 6 5 11 2 15</BaseStats>
+        <Growths>130 75 60 45 35 60 40</Growths>
+        <WLvl>0 0 121 121 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Light</Affinity>
+        <Items>
+          <Item>0 64 0</Item>
+          <Item>0 86 0</Item>
+          <Item>1 2 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>ElizaBrendan</Item>
+          <Item>BrendanVaida</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>43</Key>
+      <Value>
+        <Id>43</Id>
+        <Name>Melanie</Name>
+        <Description>A vicious girl from the streets of
+Aquleia who aspires to win at life.</Description>
+        <ClassId>17</ClassId>
+        <Level>9</Level>
+        <BaseStats>30 5 12 15 6 7 2 6</BaseStats>
+        <Growths>55 20 70 65 25 45 20</Growths>
+        <WLvl>1 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Anima</Affinity>
+        <Items>
+          <Item>0 2 25</Item>
+          <Item>1 14 15</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>ElizaMelanie</Item>
+          <Item>MelanieZephyr</Item>
+          <Item>MelanieSaka</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>44</Key>
+      <Value>
+        <Id>44</Id>
+        <Name>Zephyr</Name>
+        <Description>A signed Ilian huntress, slow to
+comprehend but swift with a spear.</Description>
+        <ClassId>37</ClassId>
+        <Level>7</Level>
+        <BaseStats>31 9 11 13 7 2 5 7</BaseStats>
+        <Growths>55 50 55 45 35 30 30</Growths>
+        <WLvl>0 31 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Wind</Affinity>
+        <Items>
+          <Item>0 32 25</Item>
+          <Item>0 34 20</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>MelanieZephyr</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>45</Key>
+      <Value>
+        <Id>45</Id>
+        <Name>Vaida</Name>
+        <Description>A wandering Draco Knight.
+Defensive and mysterious.</Description>
+        <ClassId>23</ClassId>
+        <Level>10</Level>
+        <BaseStats>43 11 9 6 6 13 1 10</BaseStats>
+        <Growths>80 50 40 45 40 45 40</Growths>
+        <WLvl>0 71 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 38 30</Item>
+          <Item>1 2 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>BrendanVaida</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>46</Key>
+      <Value>
+        <Id>46</Id>
+        <Name>Saka</Name>
+        <Description>A warrior from a distant land
+with alien mannerisms.</Description>
+        <ClassId>27</ClassId>
+        <Level>14</Level>
+        <BaseStats>36 10 13 11 8 6 11 7</BaseStats>
+        <Growths>60 30 40 60 35 40 55</Growths>
+        <WLvl>121 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Water</Affinity>
+        <Items>
+          <Item>0 10 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>MelanieSaka</Item>
+          <Item>SakaElle</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>51</Key>
+      <Value>
+        <Id>51</Id>
+        <Name>Elle</Name>
+        <Description>A holy warrior of fierce talent
+who is reluctant to lead.</Description>
+        <ClassId>78</ClassId>
+        <Level>1</Level>
+        <BaseStats>30 9 11 11 8 8 6 8</BaseStats>
+        <Growths>140 80 80 70 60 40 70</Growths>
+        <WLvl>0 0 0 0 0 0 0 71 0 1 0 0 0</WLvl>
+        <Gender>3</Gender>
+        <Affinity>Water</Affinity>
+        <Items>
+          <Item>0 132 30</Item>
+          <Item>1 25 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>SakaElle</Item>
+          <Item>WilliamElle</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>52</Key>
+      <Value>
+        <Id>52</Id>
+        <Name>William</Name>
+        <Description>A quiet pastor. Somewhat
+severe in manner, yet kind.</Description>
+        <ClassId>38</ClassId>
+        <Level>9</Level>
+        <BaseStats>35 7 8 8 12 7 12 7</BaseStats>
+        <Growths>90 20 25 35 55 40 50</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 0 71 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 152 0</Item>
+          <Item>1 25 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports>
+          <Item>ElizaWilliam</Item>
+          <Item>WilliamElle</Item>
+        </Supports>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>78</Key>
+      <Value>
+        <Id>78</Id>
+        <Name>Belmont</Name>
+        <Description>Beloved rising star Dragon-General,
+fallen to the earth and forgotten.</Description>
+        <ClassId>61</ClassId>
+        <Level>1</Level>
+        <BaseStats>58 20 18 19 13 19 9 12</BaseStats>
+        <Growths>65 45 25 40 45 45 20</Growths>
+        <WLvl>0 121 121 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Light</Affinity>
+        <Items>
+          <Item>0 42 20</Item>
+          <Item>1 27 1</Item>
+          <Item>1 61 -1</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>86</Key>
+      <Value>
+        <Id>86</Id>
+        <Name>Isaac</Name>
+        <Description>Sir Isaac the Dragon-Blooded of
+the Pheraean Knights Elite.</Description>
+        <ClassId>62</ClassId>
+        <Level>12</Level>
+        <BaseStats>65 19 23 16 14 15 11 15</BaseStats>
+        <Growths>90 40 35 15 35 35 15</Growths>
+        <WLvl>0 0 251 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Ice</Affinity>
+        <Items>
+          <Item>0 66 20</Item>
+          <Item>0 60 20</Item>
+          <Item>1 3 3</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>87</Key>
+      <Value>
+        <Id>87</Id>
+        <Name>Meredith</Name>
+        <Description>Sir Meredith the Strong of
+the Pheraean Knights Elite.</Description>
+        <ClassId>79</ClassId>
+        <Level>3</Level>
+        <BaseStats>42 16 14 17 15 10 12 9</BaseStats>
+        <Growths>60 35 30 45 40 30 50</Growths>
+        <WLvl>0 0 0 0 71 121 181 0 0 0 0 0 0</WLvl>
+        <Gender>3</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 123 20</Item>
+          <Item>0 112 30</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>88</Key>
+      <Value>
+        <Id>88</Id>
+        <Name>Deacon</Name>
+        <Description>Sir Deacon the Bright of
+the Pheraean Knights Elite.</Description>
+        <ClassId>113</ClassId>
+        <Level>15</Level>
+        <BaseStats>43 0 8 14 22 10 16 9</BaseStats>
+        <Growths>55 0 25 50 70 40 75</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Wind</Affinity>
+        <Items>
+          <Item>1 91 10</Item>
+          <Item>1 1 5</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>101</Key>
+      <Value>
+        <Id>101</Id>
+        <Name>Mazda</Name>
+        <Description>A captain of Bern's honor guard.
+Equally ugly inside and out.</Description>
+        <ClassId>33</ClassId>
+        <Level>3</Level>
+        <BaseStats>34 10 4 3 3 11 4 13</BaseStats>
+        <Growths>100 50 40 20 25 55 10</Growths>
+        <WLvl>0 0 31 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Dark</Affinity>
+        <Items>
+          <Item>0 59 45</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>107</Key>
+      <Value>
+        <Id>107</Id>
+        <Name>Darin</Name>
+        <Description>Darin is now the Marquess
+of Laus, and proudly so.</Description>
+        <ClassId>30</ClassId>
+        <Level>5</Level>
+        <BaseStats>36 10 6 4 5 12 10 12</BaseStats>
+        <Growths>90 40 30 25 20 50 20</Growths>
+        <WLvl>0 0 31 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Light</Affinity>
+        <Items>
+          <Item>0 59 45</Item>
+          <Item>0 60 20</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>171</Key>
+      <Value>
+        <Id>171</Id>
+        <Name>Anoleis</Name>
+        <Description>A well-loved playboy at home,
+and a fierce warrior on tour.</Description>
+        <ClassId>27</ClassId>
+        <Level>8</Level>
+        <BaseStats>35 10 7 9 4 8 4 10</BaseStats>
+        <Growths>105 30 35 25 35 30 25</Growths>
+        <WLvl>121 0 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Wind</Affinity>
+        <Items>
+          <Item>0 13 25</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>172</Key>
+      <Value>
+        <Id>172</Id>
+        <Name>Sarathi</Name>
+        <Description>Middle-aged Bernite who is eager
+to retire, but a slave to his cause.</Description>
+        <ClassId>31</ClassId>
+        <Level>9</Level>
+        <BaseStats>33 11 10 8 5 10 6 10</BaseStats>
+        <Growths>95 35 25 25 40 35 25</Growths>
+        <WLvl>0 91 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Earth</Affinity>
+        <Items>
+          <Item>0 38 30</Item>
+          <Item>0 34 20</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>173</Key>
+      <Value>
+        <Id>173</Id>
+        <Name>Beck</Name>
+        <Description>A mysterious agent of Bern's
+military intelligence force.</Description>
+        <ClassId>34</ClassId>
+        <Level>10</Level>
+        <BaseStats>39 13 12 5 6 13 5 14</BaseStats>
+        <Growths>95 35 30 20 35 40 25</Growths>
+        <WLvl>0 121 0 0 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Thunder</Affinity>
+        <Items>
+          <Item>0 43 25</Item>
+          <Item>0 40 18</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>175</Key>
+      <Value>
+        <Id>175</Id>
+        <Name>Boston</Name>
+        <Description>A veteran of many coups and wars.
+More importantly, a deadly swordsman.</Description>
+        <ClassId>65</ClassId>
+        <Level>7</Level>
+        <BaseStats>52 20 15 14 10 16 14 13</BaseStats>
+        <Growths>95 30 30 30 35 30 25</Growths>
+        <WLvl>121 1 181 1 0 0 0 0 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Dark</Affinity>
+        <Items>
+          <Item>0 71 20</Item>
+          <Item>0 15 20</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>176</Key>
+      <Value>
+        <Id>176</Id>
+        <Name>Alec</Name>
+        <Description>A witch of the Bernese ranges, proud
+of the legends carved around her deeds.</Description>
+        <ClassId>80</ClassId>
+        <Level>4</Level>
+        <BaseStats>43 16 13 16 18 15 14 6</BaseStats>
+        <Growths>75 30 25 30 45 30 30</Growths>
+        <WLvl>0 0 0 0 71 121 1 0 0 1 0 0 0</WLvl>
+        <Gender>1</Gender>
+        <Affinity>Fire</Affinity>
+        <Items>
+          <Item>0 103 20</Item>
+          <Item>0 115 5</Item>
+          <Item>1 11 1</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>182</Key>
+      <Value>
+        <Id>182</Id>
+        <Name>Crane</Name>
+        <Description>The leader of the world's
+largest underworld industry.</Description>
+        <ClassId>84</ClassId>
+        <Level>16</Level>
+        <BaseStats>62 30 23 15 6 16 23 11</BaseStats>
+        <Growths>85 35 30 25 30 30 35</Growths>
+        <WLvl>0 0 0 0 0 0 0 0 251 1 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Water</Affinity>
+        <Items>
+          <Item>0 146 20</Item>
+          <Item>0 144 15</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>183</Key>
+      <Value>
+        <Id>183</Id>
+        <Name>Stephen</Name>
+        <Description>Crane's personal attendant
+and master of security.</Description>
+        <ClassId>88</ClassId>
+        <Level>14</Level>
+        <BaseStats>53 21 17 16 22 14 22 9</BaseStats>
+        <Growths>75 30 25 25 55 25 30</Growths>
+        <WLvl>0 0 0 0 0 0 0 181 0 0 0 0 0</WLvl>
+        <Gender>0</Gender>
+        <Affinity>Anima</Affinity>
+        <Items>
+          <Item>0 132 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+          <Item>0 0 0</Item>
+        </Items>
+        <Supports />
+        <Skills />
+      </Value>
+    </Item>
+  </Asset>
+</XnaContent>

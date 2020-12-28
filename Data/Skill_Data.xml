@@ -1,0 +1,1718 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Generic="System.Collections.Generic">
+  <Asset Type="Generic:Dictionary[int,TactileLibrary.Data_Skill]">
+    <Item>
+      <Key>1</Key>
+      <Value>
+        <Id>1</Id>
+        <Name>Guts</Name>
+        <Description>Uther's temper is legendary from the 
+halls of Aquleia to port Badon.
+(HP loss raises Str/Skl/Lck, fades over time)</Description>
+        <Abstract>GUTS</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>2</Key>
+      <Value>
+        <Id>2</Id>
+        <Name>Determination</Name>
+        <Description>Uther's mighty assault is so ferocious it
+brushes aside the blows of lesser fighters.
+(Skl/2%: Nullify attack, counter if melee)</Description>
+        <Abstract>DETER</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Animation_Id>1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>3</Key>
+      <Value>
+        <Id>3</Id>
+        <Name>Dash</Name>
+        <Description>Tristan is well used to punishing his
+body for the good of the cause.
+(Give up other actions to move again)</Description>
+        <Abstract>DASH</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>4</Key>
+      <Value>
+        <Id>4</Id>
+        <Name>Frenzy</Name>
+        <Description>Tristan's style seems wild and erratic, but
+his surprise attacks are planned with care.
+(Str/2%: Attack again with extra crit)</Description>
+        <Abstract>FRENZY</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Animation_Id>2</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>5</Key>
+      <Value>
+        <Id>5</Id>
+        <Name>Vantage</Name>
+        <Description>Eliza is deadly, cunning, and ready
+to preempt any move you make.
+(Always strikes first)</Description>
+        <Abstract>VANT</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>6</Key>
+      <Value>
+        <Id>6</Id>
+        <Name>Cancel</Name>
+        <Description>Eliza strives not to prioritize offense
+or defense, but to achieve both at once.
+(Spd%: Cancels enemy's next attack)</Description>
+        <Abstract>CANCEL</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>8</Key>
+      <Value>
+        <Id>8</Id>
+        <Name>Faith</Name>
+        <Description>Years of piety and reverence have 
+made the priest's soul pure.
+(Increase staff healing power by 5 HP per tier)</Description>
+        <Abstract>FAITH</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>9</Key>
+      <Value>
+        <Id>9</Id>
+        <Name>Dodge +10</Name>
+        <Description>The most coveted art is the ability
+to outwit the fates themselves.
+(Grants Dodge +10)</Description>
+        <Abstract>DODGE10</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>10</Key>
+      <Value>
+        <Id>10</Id>
+        <Name>Critical +5</Name>
+        <Description>Expertise in dealing killing blows
+requires dedicated training.
+(Grants Crit +5)</Description>
+        <Abstract>CRIT5</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>11</Key>
+      <Value>
+        <Id>11</Id>
+        <Name>Critical +10</Name>
+        <Description>Expertise in dealing killing blows
+requires dedicated training.
+(Grants Crit +10)</Description>
+        <Abstract>CRIT10</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>12</Key>
+      <Value>
+        <Id>12</Id>
+        <Name>Critical + 15</Name>
+        <Description>Expertise in dealing killing blows
+requires dedicated training.
+(Grants Crit +15)</Description>
+        <Abstract>CRIT15</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>13</Key>
+      <Value>
+        <Id>13</Id>
+        <Name>Canto</Name>
+        <Description>A well-trained rider can perform
+many tasks mid-gallop.
+(Can use leftover move after most actions)</Description>
+        <Abstract>CANTO</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>10</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>14</Key>
+      <Value>
+        <Id>14</Id>
+        <Name>Savior</Name>
+        <Description>Fighting on another's behalf is 
+second nature to the heroic.
+(No rescue penalties, enables Shelter and Refuge)</Description>
+        <Abstract>SAVIOR</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>11</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>15</Key>
+      <Value>
+        <Id>15</Id>
+        <Name>Focus</Name>
+        <Description>Steady footing can make all the
+difference in a clash.
+(Pow +4 when moving one tile or less)</Description>
+        <Abstract>FOCUS</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>7</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>16</Key>
+      <Value>
+        <Id>16</Id>
+        <Name>Forest Movement</Name>
+        <Description></Description>
+        <Abstract>FRSTMV</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>17</Key>
+      <Value>
+        <Id>17</Id>
+        <Name>Swim</Name>
+        <Description>A sailor who cannot swim
+will surely drown.
+(Can traverse water)</Description>
+        <Abstract>SEAMV</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>12</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>18</Key>
+      <Value>
+        <Id>18</Id>
+        <Name>Climb</Name>
+        <Description>One needs both agility and power
+in order to scale sheer rock.
+(Can traverse mountains)</Description>
+        <Abstract>MNTNMV</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>13</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>19</Key>
+      <Value>
+        <Id>19</Id>
+        <Name>Pathfinding</Name>
+        <Description>Rather than face a foe head-on,
+a nomad can take to better ground.
+(Lower movement costs in rough terrain)</Description>
+        <Abstract>NMDMV</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>14</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>20</Key>
+      <Value>
+        <Id>20</Id>
+        <Name>Siege Training</Name>
+        <Description>It takes more than a common
+mind to tame the machine.
+(Allows Ballista operation)</Description>
+        <Abstract>SIEGE</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>16</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>21</Key>
+      <Value>
+        <Id>21</Id>
+        <Name>Knife</Name>
+        <Description>Short, easy to conceal throwing blades
+that favor finesse and utility over power.
+(Swords: Skl boosts Str, Mgt -3, Hit +10)</Description>
+        <Abstract>KNIFE</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>18</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>22</Key>
+      <Value>
+        <Id>22</Id>
+        <Name>Crossbow</Name>
+        <Description>A mechanical bow doesn't need a
+strong wielder - it helps, however.
+(Bows: Mgt multiplied, Str instead gives AS)</Description>
+        <Abstract>CROSSBOW</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>20</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>23</Key>
+      <Value>
+        <Id>23</Id>
+        <Name>Steal</Name>
+        <Description>A feint, a brush, and access
+to the enemy's pockets.
+(Can steal from slower enemies)</Description>
+        <Abstract>STEAL</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>19</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>24</Key>
+      <Value>
+        <Id>24</Id>
+        <Name>Thieving</Name>
+        <Description></Description>
+        <Abstract></Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>19</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>25</Key>
+      <Value>
+        <Id>25</Id>
+        <Name>Pick</Name>
+        <Description>Security mechanisms and thieves
+have long been in an arms race.
+(Open doors and chests)</Description>
+        <Abstract>PICK</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>21</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>26</Key>
+      <Value>
+        <Id>26</Id>
+        <Name>Nihil</Name>
+        <Description>Awareness of the enemy's state of
+mind exposes their true intentions.
+(Nullifies enemy skills, canceled by Nihil)</Description>
+        <Abstract>NIHIL</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>27</Key>
+      <Value>
+        <Id>27</Id>
+        <Name>Nosferatu</Name>
+        <Description>To see the hope die in an enemy's
+eyes ignites one's own will to fight.
+(Recover HP equal to damage dealt)</Description>
+        <Abstract>NOSF</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>28</Key>
+      <Value>
+        <Id>28</Id>
+        <Name>Guerilla</Name>
+        <Description>While the enemy trudges in muck, the trees
+and rocks offer a better path to the nimble.
+(All terrain costs 1 movement to cross)</Description>
+        <Abstract>GUER</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>29</Key>
+      <Value>
+        <Id>29</Id>
+        <Name>Prestige</Name>
+        <Description>Some names carry as much
+weight as any warhammer.
+(Ally Hit/Crit +10 within 3 tiles)</Description>
+        <Abstract>PSTG</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>30</Key>
+      <Value>
+        <Id>30</Id>
+        <Name>Cyclone</Name>
+        <Description>A fierce wind brushes aside
+bolts and insults alike.
+(Avoid +25 against physical ranged attacks)</Description>
+        <Abstract>CYCLONE</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>31</Key>
+      <Value>
+        <Id>31</Id>
+        <Name>Vendetta</Name>
+        <Description>Some people remember every transgression,
+and carry them for the rest of their days.
+(Increase offense in increments when hit)</Description>
+        <Abstract>VENDE</Abstract>
+        <Image_Name>Personal</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>32</Key>
+      <Value>
+        <Id>32</Id>
+        <Name>Flight</Name>
+        <Description>It is only the blessed few who
+are able to soar on the winds.
+(Grants Canto, and Mov +2 unless rescuing)</Description>
+        <Abstract>FLIGHT</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>15</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>33</Key>
+      <Value>
+        <Id>33</Id>
+        <Name>Anticipation</Name>
+        <Description>Sacaean braves are never
+caught unawares.
+(Reflexively swap weapon)</Description>
+        <Abstract>ANTICI</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>22</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>34</Key>
+      <Value>
+        <Id>34</Id>
+        <Name>Siege Mastery</Name>
+        <Description>True mastery of the siegecrafts
+takes sacrifice, talent, and vision.
+(Ballista operation, Atk +10 with ballistae)</Description>
+        <Abstract>SIEGEMST</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>17</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>35</Key>
+      <Value>
+        <Id>35</Id>
+        <Name>Sacrifice</Name>
+        <Description>All true knights aspire to martyrdom; a
+meaningful death for the good of others.
+(Heal another, sacrificing up to Lck x2 HP)</Description>
+        <Abstract>SACRIFICE</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>23</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>36</Key>
+      <Value>
+        <Id>36</Id>
+        <Name>Nullify</Name>
+        <Description>Specialized armor or defensive practices
+can compensate for a great weakness.
+(Nullifies enemy effective bonuses)</Description>
+        <Abstract>NULL</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>37</Key>
+      <Value>
+        <Id>37</Id>
+        <Name>Fortune</Name>
+        <Description>Everyone has that one friend who took a
+bolt through the head and laughed it off.
+(Nullifies enemy criticals)</Description>
+        <Abstract>FORT</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>38</Key>
+      <Value>
+        <Id>38</Id>
+        <Name>Blessing</Name>
+        <Description>A charm that hardens steel, wood,
+and leather, protecting against wear.
+(Weapons do not use durability)</Description>
+        <Abstract>BLESS</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>41</Key>
+      <Value>
+        <Id>41</Id>
+        <Name>Astra</Name>
+        <Description>Command (Spd): Move with blinding
+speed, like a shower of meteors.
+(Attack five times at half damage)</Description>
+        <Abstract>ASTRA</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>2</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>42</Key>
+      <Value>
+        <Id>42</Id>
+        <Name>Lethality</Name>
+        <Description>Strike the jugular, the brain, or the
+heart and even the mighty will fall.
+(On crit, 50% melee/30% ranged: Instant kill)</Description>
+        <Abstract>LETHAL</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>43</Key>
+      <Value>
+        <Id>43</Id>
+        <Name>Silent Movement</Name>
+        <Description>Become the enemy's shadow,
+matching their every footstep.
+(Can pass through enemies)</Description>
+        <Abstract>SILENT</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>44</Key>
+      <Value>
+        <Id>44</Id>
+        <Name>Longbow</Name>
+        <Description>Bow techniques and modifications 
+allow for firing over great distances.
+(Grants Range +1 for Bows)</Description>
+        <Abstract>LONGBOW</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>45</Key>
+      <Value>
+        <Id>45</Id>
+        <Name>Multi-shot</Name>
+        <Description></Description>
+        <Abstract></Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>46</Key>
+      <Value>
+        <Id>46</Id>
+        <Name>Point Blank Shot</Name>
+        <Description>Firing a crossbow is a simple
+thing, requiring no time to draw.
+(Allows Bow attacks in melee)</Description>
+        <Abstract>PNTBLNK</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>47</Key>
+      <Value>
+        <Id>47</Id>
+        <Name>Luna</Name>
+        <Description>Command (Skl): Use the enemy's might
+against them, like moon reflecting sun.
+(Doubles Mgt)</Description>
+        <Abstract>LUNA</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Animation_Id>3</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>48</Key>
+      <Value>
+        <Id>48</Id>
+        <Name>Pierce</Name>
+        <Description></Description>
+        <Abstract>PIERCE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>49</Key>
+      <Value>
+        <Id>49</Id>
+        <Name>Swoop</Name>
+        <Description>Dracoknights can dive in at breakneck
+speeds, and disengage just as swiftly.
+(Initiate a melee attack within 3 range)</Description>
+        <Abstract>SWOOP</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>50</Key>
+      <Value>
+        <Id>50</Id>
+        <Name>Colossus</Name>
+        <Description>It's a universal rule: might makes
+right; the more might, the better.
+(Con - enemy Con added to Atk)</Description>
+        <Abstract>COLOSSUS</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>51</Key>
+      <Value>
+        <Id>51</Id>
+        <Name>Rage</Name>
+        <Description>The only place a berserker finds
+peace is in the clamor of battle.
+(Hit and Avoid boosted by Crit rate)</Description>
+        <Abstract>RAGE</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>10</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>52</Key>
+      <Value>
+        <Id>52</Id>
+        <Name>Dominance</Name>
+        <Description>Pressing the enemy into maintaining a
+defense leaves no room for an offense.
+(Always at Weapon Triangle Advantage)</Description>
+        <Abstract>DOMINANCE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>53</Key>
+      <Value>
+        <Id>53</Id>
+        <Name>Veteran</Name>
+        <Description>An experienced fighter knows to make 
+do with what he has on hand.
+(Bonus Weapon Masteries, Double WExp)</Description>
+        <Abstract>VETERAN</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>12</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>54</Key>
+      <Value>
+        <Id>54</Id>
+        <Name>Strafing</Name>
+        <Description>Light cavalry trade power and
+sturdiness for flexibility.
+(Can use leftover move after attacking)</Description>
+        <Abstract>STRAFING</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>13</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>55</Key>
+      <Value>
+        <Id>55</Id>
+        <Name>Commando</Name>
+        <Description></Description>
+        <Abstract>CMNDO</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>56</Key>
+      <Value>
+        <Id>56</Id>
+        <Name>Sol</Name>
+        <Description>Command (Lck x2): Holy fervor renews
+strength, like the warmth of the sun.
+(Recovers HP equal to damage done)</Description>
+        <Abstract>SOL</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>15</Image_Index>
+        <Animation_Id>1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>57</Key>
+      <Value>
+        <Id>57</Id>
+        <Name>Spirited Charge</Name>
+        <Description></Description>
+        <Abstract></Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>58</Key>
+      <Value>
+        <Id>58</Id>
+        <Name>Trample</Name>
+        <Description>Smaller foes are easily put
+under foot and forgotten.
+(Move through an enemy while attacking)</Description>
+        <Abstract>TRAMPLE</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>17</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>59</Key>
+      <Value>
+        <Id>59</Id>
+        <Name>Shield Mastery</Name>
+        <Description>Learning to balance a tower shield with
+each weapon takes time and practice.
+(Avoid +5 per rank of Weapon Mastery)</Description>
+        <Abstract>SHIELD</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>60</Key>
+      <Value>
+        <Id>60</Id>
+        <Name>Kamaitachi</Name>
+        <Description>Knights such as this possess the might
+to deal death from afar with any weapon.
+(Allow attacking at 2 range with Hit -20)</Description>
+        <Abstract>KAMAI</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>19</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>61</Key>
+      <Value>
+        <Id>61</Id>
+        <Name>Bastion</Name>
+        <Description>The Stahlfaust storms forth like death
+itself, unstoppable and inevitable.
+(Def%: Enemy deals halved damage)</Description>
+        <Abstract>BASTION</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>62</Key>
+      <Value>
+        <Id>62</Id>
+        <Name>Spiral Dive</Name>
+        <Description>Command (Skl + Spd): Retreat skyward
+to set up a devastating dive attack.
+(Grants Mgt/Crt +8, nonflying targets only)</Description>
+        <Abstract>SPRLDVE</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>21</Image_Index>
+        <Animation_Id>4</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>63</Key>
+      <Value>
+        <Id>63</Id>
+        <Name>Renewal</Name>
+        <Description></Description>
+        <Abstract>RENEW</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>64</Key>
+      <Value>
+        <Id>64</Id>
+        <Name>Sanctify</Name>
+        <Description>Beacons of saintly virtue, the light
+of the gods falls in their wake.
+(Allies heal by attacking foes within 3 tiles)</Description>
+        <Abstract>SANC</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>23</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>66</Key>
+      <Value>
+        <Id>66</Id>
+        <Name>Academic</Name>
+        <Description>A scholar for life, with
+few secrets left to learn.
+(Bonus Weapon Masteries, Double WExp)</Description>
+        <Abstract>ACADEMIC</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>67</Key>
+      <Value>
+        <Id>67</Id>
+        <Name>Entropic Shield</Name>
+        <Description>A field of chaotic magic surrounds the
+mage, keeping them safe.
+(Grants Avoid +25 vs physical weapons)</Description>
+        <Abstract>ENTROP</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>25</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>68</Key>
+      <Value>
+        <Id>68</Id>
+        <Name>Celerity</Name>
+        <Description>On a thin line between strength and
+frailty, agility makes its home.
+(Grants Mov + 2)</Description>
+        <Abstract>CELERITY</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>26</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>69</Key>
+      <Value>
+        <Id>69</Id>
+        <Name>Curse</Name>
+        <Description></Description>
+        <Abstract></Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>70</Key>
+      <Value>
+        <Id>70</Id>
+        <Name>Dreaded</Name>
+        <Description>Morale cannot hold against one so
+subsumed in darkness.
+(Enemy Hit/Crit -10 within 3 tiles)</Description>
+        <Abstract>DREAD</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>28</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>71</Key>
+      <Value>
+        <Id>71</Id>
+        <Name>Thaumaturgy</Name>
+        <Description></Description>
+        <Abstract>THAUM</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>72</Key>
+      <Value>
+        <Id>72</Id>
+        <Name>Nova</Name>
+        <Description>Command (Res): Channel the fury of the
+elements, like the rage of a dying star.
+(Doubles Mgt)</Description>
+        <Abstract>NOVA</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>30</Image_Index>
+        <Animation_Id>1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>73</Key>
+      <Value>
+        <Id>73</Id>
+        <Name>Peerless</Name>
+        <Description></Description>
+        <Abstract>PEERLESS</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>74</Key>
+      <Value>
+        <Id>74</Id>
+        <Name>Flare</Name>
+        <Description>Command (Mag): Attune a spell to a foe's
+life-force, like a sunflare warping earth's field.
+(Halve enemy Res)</Description>
+        <Abstract>FLARE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>75</Key>
+      <Value>
+        <Id>75</Id>
+        <Name>Play</Name>
+        <Description>Bolster an ally's morale and restore
+their spirit with rousing song.
+(Refresh ally and apply ring)</Description>
+        <Abstract>PLAY</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>76</Key>
+      <Value>
+        <Id>76</Id>
+        <Name>Provision</Name>
+        <Description>Quick access to bindings and supplies
+allows allies to return to the fight sooner.
+(Heals adjacent allies 10 HP each turn)</Description>
+        <Abstract>PROVISION</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>24</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>77</Key>
+      <Value>
+        <Id>77</Id>
+        <Name>Machinist</Name>
+        <Description>Supporting an army means assembling
+all manner of war machines and defenses.
+(Can deploy and maintain siege engines)</Description>
+        <Abstract>MACHINE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>78</Key>
+      <Value>
+        <Id>78</Id>
+        <Name>Hit +10</Name>
+        <Description>A keen eye, a calculating mind, and a
+thousand hours of training behind every hit.
+(Grants Hit +10)</Description>
+        <Abstract>HIT10</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>79</Key>
+      <Value>
+        <Id>79</Id>
+        <Name>Hit +25</Name>
+        <Description>A keen eye, a calculating mind, and a
+thousand hours of training behind every hit.
+(Grants Hit +25)</Description>
+        <Abstract>HIT25</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>80</Key>
+      <Value>
+        <Id>80</Id>
+        <Name>Evasiveness</Name>
+        <Description>Careful use of blocking, parrying, and rolling
+keep professional warriors out of harm's way.
+(Grants Avoid +10 except at WTD)</Description>
+        <Abstract>EVASIVE</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>81</Key>
+      <Value>
+        <Id>81</Id>
+        <Name>Pow +3</Name>
+        <Description>Power +3</Description>
+        <Abstract>POW+3</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>82</Key>
+      <Value>
+        <Id>82</Id>
+        <Name>Skl +3</Name>
+        <Description>Skill +3</Description>
+        <Abstract>SKL+3</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>83</Key>
+      <Value>
+        <Id>83</Id>
+        <Name>Spd +3</Name>
+        <Description>Speed +3</Description>
+        <Abstract>SPD+3</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>84</Key>
+      <Value>
+        <Id>84</Id>
+        <Name>Lck +3</Name>
+        <Description>Luck +3</Description>
+        <Abstract>LCK+3</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>85</Key>
+      <Value>
+        <Id>85</Id>
+        <Name>Def +3</Name>
+        <Description>Defense +3</Description>
+        <Abstract>DEF+3</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>86</Key>
+      <Value>
+        <Id>86</Id>
+        <Name>Res +3</Name>
+        <Description>Resistance +3</Description>
+        <Abstract>RES+3</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>87</Key>
+      <Value>
+        <Id>87</Id>
+        <Name>Fire Stone</Name>
+        <Description>True power of a dragon.</Description>
+        <Abstract>FIRESTONE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>88</Key>
+      <Value>
+        <Id>88</Id>
+        <Name>Parity</Name>
+        <Description>A challenge that cuts to the soul:
+dare you face me in a fair fight?
+(Negates weapon triangle and terrain)</Description>
+        <Abstract>PARITY</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>91</Key>
+      <Value>
+        <Id>91</Id>
+        <Name>Pow +5</Name>
+        <Description>Power +5</Description>
+        <Abstract>POW+5</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>92</Key>
+      <Value>
+        <Id>92</Id>
+        <Name>Skl +5</Name>
+        <Description>Skill +5</Description>
+        <Abstract>SKL+5</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>93</Key>
+      <Value>
+        <Id>93</Id>
+        <Name>Lck +5</Name>
+        <Description>Luck +5</Description>
+        <Abstract>LCK+5</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>94</Key>
+      <Value>
+        <Id>94</Id>
+        <Name>Disruption</Name>
+        <Description>Mastery over the forces of 
+magic and those who command it.
+(Atk +5 vs Magic except at WTD)</Description>
+        <Abstract>TOMEBREAK</Abstract>
+        <Image_Name>Class</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>96</Key>
+      <Value>
+        <Id>96</Id>
+        <Name>HP Growth% +20</Name>
+        <Description></Description>
+        <Abstract>HP%+20</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>97</Key>
+      <Value>
+        <Id>97</Id>
+        <Name>Pow Growth% +10</Name>
+        <Description></Description>
+        <Abstract>POW%+10</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>98</Key>
+      <Value>
+        <Id>98</Id>
+        <Name>Skl Growth% +10</Name>
+        <Description></Description>
+        <Abstract>SKL%+10</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>99</Key>
+      <Value>
+        <Id>99</Id>
+        <Name>Spd Growth% +10</Name>
+        <Description></Description>
+        <Abstract>SPD%+10</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>100</Key>
+      <Value>
+        <Id>100</Id>
+        <Name>Lck Growth% +10</Name>
+        <Description></Description>
+        <Abstract>LCK%+10</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>101</Key>
+      <Value>
+        <Id>101</Id>
+        <Name>Def Growth% +10</Name>
+        <Description></Description>
+        <Abstract>DEF%+10</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>102</Key>
+      <Value>
+        <Id>102</Id>
+        <Name>Res Growth% +10</Name>
+        <Description></Description>
+        <Abstract>RES%+10</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>103</Key>
+      <Value>
+        <Id>103</Id>
+        <Name>Affinity Growth% +10</Name>
+        <Description></Description>
+        <Abstract>AFFIN%+10</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>111</Key>
+      <Value>
+        <Id>111</Id>
+        <Name>Pow +2</Name>
+        <Description>Power +2</Description>
+        <Abstract>POW+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>112</Key>
+      <Value>
+        <Id>112</Id>
+        <Name>Skl +2</Name>
+        <Description>Skill +2</Description>
+        <Abstract>SKL+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>113</Key>
+      <Value>
+        <Id>113</Id>
+        <Name>Spd +2</Name>
+        <Description>Speed +2</Description>
+        <Abstract>SPD+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>114</Key>
+      <Value>
+        <Id>114</Id>
+        <Name>Lck +2</Name>
+        <Description>Luck +2</Description>
+        <Abstract>LCK+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>115</Key>
+      <Value>
+        <Id>115</Id>
+        <Name>Def +2</Name>
+        <Description>Defense +2</Description>
+        <Abstract>DEF+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>116</Key>
+      <Value>
+        <Id>116</Id>
+        <Name>Res +2</Name>
+        <Description>Resistance +2</Description>
+        <Abstract>RES+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>117</Key>
+      <Value>
+        <Id>117</Id>
+        <Name>Con +2</Name>
+        <Description>Constitution +2</Description>
+        <Abstract>CON+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>118</Key>
+      <Value>
+        <Id>118</Id>
+        <Name>Affinity Stats +2</Name>
+        <Description></Description>
+        <Abstract>AFFIN+2</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>121</Key>
+      <Value>
+        <Id>121</Id>
+        <Name>Sleep</Name>
+        <Description></Description>
+        <Abstract>SLEEP</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>122</Key>
+      <Value>
+        <Id>122</Id>
+        <Name>Slow</Name>
+        <Description></Description>
+        <Abstract>SLOW</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>123</Key>
+      <Value>
+        <Id>123</Id>
+        <Name>Drunk</Name>
+        <Description></Description>
+        <Abstract>DRUNK</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>124</Key>
+      <Value>
+        <Id>124</Id>
+        <Name>Renewal</Name>
+        <Description></Description>
+        <Abstract>RENEW</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>125</Key>
+      <Value>
+        <Id>125</Id>
+        <Name>Smite</Name>
+        <Description>The old scriptures preach of wrath
+and justice, and the end of evil.
+(Mgt and WTA bonus doubled vs Dark)</Description>
+        <Abstract>SMITE</Abstract>
+        <Image_Name>Mastery</Image_Name>
+        <Image_Index>23</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>131</Key>
+      <Value>
+        <Id>131</Id>
+        <Name>Deus's Geas</Name>
+        <Description></Description>
+        <Abstract>DEUS</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>132</Key>
+      <Value>
+        <Id>132</Id>
+        <Name>Mulciber's Iron</Name>
+        <Description></Description>
+        <Abstract>MULCIBER</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>133</Key>
+      <Value>
+        <Id>133</Id>
+        <Name>Set's Litany</Name>
+        <Description></Description>
+        <Abstract>SET</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>134</Key>
+      <Value>
+        <Id>134</Id>
+        <Name>Mot's Mercy</Name>
+        <Description></Description>
+        <Abstract>MOT</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>135</Key>
+      <Value>
+        <Id>135</Id>
+        <Name>El's Passage</Name>
+        <Description></Description>
+        <Abstract>EL</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>136</Key>
+      <Value>
+        <Id>136</Id>
+        <Name>Deus's Cursed Geas</Name>
+        <Description></Description>
+        <Abstract>DEUSCURSE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>137</Key>
+      <Value>
+        <Id>137</Id>
+        <Name>Mulciber's Cursed Iron</Name>
+        <Description></Description>
+        <Abstract>MULCIBERCURSE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>138</Key>
+      <Value>
+        <Id>138</Id>
+        <Name>Set's Cursed Litany</Name>
+        <Description></Description>
+        <Abstract>SETCURSE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>139</Key>
+      <Value>
+        <Id>139</Id>
+        <Name>Mot's Cursed Mercy</Name>
+        <Description></Description>
+        <Abstract>MOTCURSE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>140</Key>
+      <Value>
+        <Id>140</Id>
+        <Name>El's Cursed Passage</Name>
+        <Description></Description>
+        <Abstract>ELCURSE</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>141</Key>
+      <Value>
+        <Id>141</Id>
+        <Name>Bargain</Name>
+        <Description></Description>
+        <Abstract>BARGAIN</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+    <Item>
+      <Key>142</Key>
+      <Value>
+        <Id>142</Id>
+        <Name>Member</Name>
+        <Description>Membership to a clandestine merchant
+conspiracy just as insidious as it sounds.
+(Grants entry to the Secret Shop network)</Description>
+        <Abstract>MEMBER</Abstract>
+        <Image_Name></Image_Name>
+        <Image_Index>0</Image_Index>
+        <Animation_Id>-1</Animation_Id>
+        <Map_Anim_Id>-1</Map_Anim_Id>
+      </Value>
+    </Item>
+  </Asset>
+</XnaContent>

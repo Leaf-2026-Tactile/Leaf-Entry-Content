@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Generic="System.Collections.Generic">
+  <Asset Type="Generic:Dictionary[string,TactileLibrary.Data_Generic_Actor]">
+    <Item>
+      <Key>Bern</Key>
+      <Value>
+        <Name>Bern</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Members of Bern's Royal Guard.
+As proud as they are vicious.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Etruria</Key>
+      <Value>
+        <Name>Etruria</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>The rogue Etrurian third army, cut-
+throats and deserters rank and file.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Etruria_Hemda</Key>
+      <Value>
+        <Name>Etruria_Hemda</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Hemda's militia, an assortment of
+overtrained blowhards and scrappy fools.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_Bern</Key>
+      <Value>
+        <Name>Merc_Bern</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>A Bernite soldiering abroad
+for gold and glory.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_Ilia</Key>
+      <Value>
+        <Name>Merc_Ilia</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>One of Ilia's famed pegasus
+mercenaries, here to work.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_IliaM</Key>
+      <Value>
+        <Name>Merc_IliaM</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>An Ilian border guard
+using his skills abroad.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_Bern2</Key>
+      <Value>
+        <Name>Merc_Bern2</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Assorted sellswords and killers
+from every corner of Elibe.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_Etruria</Key>
+      <Value>
+        <Name>Merc_Etruria</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Assorted sellswords and killers
+from every corner of Elibe.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_Rebel</Key>
+      <Value>
+        <Name>Merc_Rebel</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Assorted sellswords and killers
+from every corner of Elibe.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_Sacae</Key>
+      <Value>
+        <Name>Merc_Sacae</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Assorted sellswords and killers
+from every corner of Elibe.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Merc_Western</Key>
+      <Value>
+        <Name>Merc_Western</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Assorted sellswords and killers
+from every corner of Elibe.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Ostia</Key>
+      <Value>
+        <Name>Ostia</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Soldiers of Ostia, the sovereign.
+Proud fighters of the League.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Laus</Key>
+      <Value>
+        <Name>Laus</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>The loyal retinue of Marquess
+Laus, and his father before him.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Thria</Key>
+      <Value>
+        <Name>Thria</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>A sortie of Thrian armored
+cavalry, holding to the last.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Tania</Key>
+      <Value>
+        <Name>Tania</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Church-knights of Tania
+and their loyal retainers.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Bandit</Key>
+      <Value>
+        <Name>Bandit</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Bandits staking out their turf.
+Loud, violent and probably drunk.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Bandit_Falsaron</Key>
+      <Value>
+        <Name>Bandit_Falsaron</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>A vicious member of the
+roaming Falsaron bandits.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Rebel</Key>
+      <Value>
+        <Name>Rebel</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Consider themselves revolutionaries,
+but they are only as loyal as their pay.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Pirate</Key>
+      <Value>
+        <Name>Pirate</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>The Stallion's bloodthirsty crew of
+deplorables, wanted the world over.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Pirate_Rebel</Key>
+      <Value>
+        <Name>Pirate_Rebel</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>A peculiar gang of pirates who
+operate along the Lycian rivers.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Inmate</Key>
+      <Value>
+        <Name>Inmate</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Dissidents and rebels, locked
+away for resisting injustice.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Member</Key>
+      <Value>
+        <Name>Member</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>A clandestine task force
+made up of hardened killers.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Killer</Key>
+      <Value>
+        <Name>Killer</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Contracted murderers, bullies, and
+extortionists, happy to help.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Traitor</Key>
+      <Value>
+        <Name>Traitor</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Men on the city's payroll who take
+a little extra to turn a blind eye.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Junior_Oldest</Key>
+      <Value>
+        <Name>Junior_Oldest</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Bartfried Junior, the oldest
+and proudest of Bart's sons.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Junior_Middle</Key>
+      <Value>
+        <Name>Junior_Middle</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Bart Junior, the sulky and
+jealous middle child.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Junior_Youngest</Key>
+      <Value>
+        <Name>Junior_Youngest</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Fred Junior, Bart's beloved
+youngest child.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Citizen_Etruria</Key>
+      <Value>
+        <Name>Citizen_Etruria</Name>
+        <MiniFaceName>Etruria</MiniFaceName>
+        <Description>Peasant farmers and workmen,
+caught up in the conflict.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Citizen_Man</Key>
+      <Value>
+        <Name>Citizen_Man</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Peasant farmers and workmen,
+caught up in the conflict.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Citizen_Woman</Key>
+      <Value>
+        <Name>Citizen_Woman</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Peasant farmers and workmen,
+caught up in the conflict.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+    <Item>
+      <Key>Citizen_Girl</Key>
+      <Value>
+        <Name>Citizen_Girl</Name>
+        <MiniFaceName></MiniFaceName>
+        <Description>Peasant farmers and workmen,
+caught up in the conflict.</Description>
+        <BaseStats>0 0 0 0 0 0 0 0</BaseStats>
+        <Growths>0 0 0 0 0 0 0</Growths>
+        <Skills />
+      </Value>
+    </Item>
+  </Asset>
+</XnaContent>

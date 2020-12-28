@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Generic="System.Collections.Generic">
+  <Asset Type="Generic:List[TactileLibrary.Data_Chapter]">
+    <Item>
+      <Id>Tr1</Id>
+      <Prior_Chapters />
+      <Prior_Ranking_Chapters />
+      <Completed_Chapters />
+      <Standalone>true</Standalone>
+      <Label>TrialMap</Label>
+      <LabelString>1</LabelString>
+      <Chapter_Name>Escalation</Chapter_Name>
+      <WorldMapNameFormatString></WorldMapNameFormatString>
+      <DisplayNameFormatString>Trial Map {1}:{2}</DisplayNameFormatString>
+      <FileSelectNameFormatString></FileSelectNameFormatString>
+      <ShortNameFormatString></ShortNameFormatString>
+      <ListNameFormatString></ListNameFormatString>
+      <AlternateTitle></AlternateTitle>
+      <Arc></Arc>
+      <World_Map_Loc>1282 805</World_Map_Loc>
+      <World_Map_Lord_Id>1</World_Map_Lord_Id>
+      <Turn_Themes>
+        <Item></Item>
+        <Item>Distant Travels</Item>
+        <Item>Enemies Appear</Item>
+        <Item>Binding Ties</Item>
+        <Item>Enemies Appear</Item>
+      </Turn_Themes>
+      <Battle_Themes>
+        <Item></Item>
+        <Item>Strike</Item>
+        <Item>Safeguard</Item>
+        <Item>Strike</Item>
+        <Item>Safeguard</Item>
+      </Battle_Themes>
+      <Battalion>3</Battalion>
+      <Text_Key>Tr1</Text_Key>
+      <Event_Data_Id>Tr1Intro</Event_Data_Id>
+      <Unranked>false</Unranked>
+      <Ranking_Turns>18</Ranking_Turns>
+      <Ranking_Combat>225</Ranking_Combat>
+      <Ranking_Exp>1650</Ranking_Exp>
+      <Ranking_Completion>4</Ranking_Completion>
+      <Preset_Data>
+        <Lord_Lvl>5</Lord_Lvl>
+        <Units>7</Units>
+        <Gold>0</Gold>
+        <Playtime>0</Playtime>
+      </Preset_Data>
+      <Progression_Ids>
+        <Item>Tr1</Item>
+      </Progression_Ids>
+    </Item>
+    <Item>
+      <Id>Tr2</Id>
+      <Prior_Chapters />
+      <Prior_Ranking_Chapters />
+      <Completed_Chapters>
+        <Item>Tr1</Item>
+      </Completed_Chapters>
+      <Standalone>true</Standalone>
+      <Label>TrialMap</Label>
+      <LabelString>2</LabelString>
+      <Chapter_Name>Siege</Chapter_Name>
+      <WorldMapNameFormatString></WorldMapNameFormatString>
+      <DisplayNameFormatString>Trial Map {1}:{2}</DisplayNameFormatString>
+      <FileSelectNameFormatString></FileSelectNameFormatString>
+      <ShortNameFormatString></ShortNameFormatString>
+      <ListNameFormatString></ListNameFormatString>
+      <AlternateTitle></AlternateTitle>
+      <Arc></Arc>
+      <World_Map_Loc>1162 885</World_Map_Loc>
+      <World_Map_Lord_Id>1</World_Map_Lord_Id>
+      <Turn_Themes>
+        <Item></Item>
+        <Item>Distant Travels</Item>
+        <Item>The Messenger</Item>
+        <Item>Binding Ties</Item>
+        <Item>Enemies Appear</Item>
+      </Turn_Themes>
+      <Battle_Themes>
+        <Item></Item>
+        <Item>Strike</Item>
+        <Item>Safeguard</Item>
+        <Item>Strike</Item>
+        <Item>Safeguard</Item>
+      </Battle_Themes>
+      <Battalion>3</Battalion>
+      <Text_Key>Tr2</Text_Key>
+      <Event_Data_Id>Tr2Intro</Event_Data_Id>
+      <Unranked>false</Unranked>
+      <Ranking_Turns>40</Ranking_Turns>
+      <Ranking_Combat>400</Ranking_Combat>
+      <Ranking_Exp>2200</Ranking_Exp>
+      <Ranking_Completion>20</Ranking_Completion>
+      <Preset_Data>
+        <Lord_Lvl>13</Lord_Lvl>
+        <Units>10</Units>
+        <Gold>5000</Gold>
+        <Playtime>0</Playtime>
+      </Preset_Data>
+      <Progression_Ids>
+        <Item>Tr2</Item>
+      </Progression_Ids>
+    </Item>
+    <Item>
+      <Id>Tr3</Id>
+      <Prior_Chapters />
+      <Prior_Ranking_Chapters />
+      <Completed_Chapters>
+        <Item>Tr2</Item>
+      </Completed_Chapters>
+      <Standalone>true</Standalone>
+      <Label>TrialMap</Label>
+      <LabelString>3</LabelString>
+      <Chapter_Name>Providence</Chapter_Name>
+      <WorldMapNameFormatString></WorldMapNameFormatString>
+      <DisplayNameFormatString>Trial Map {1}:{2}</DisplayNameFormatString>
+      <FileSelectNameFormatString></FileSelectNameFormatString>
+      <ShortNameFormatString></ShortNameFormatString>
+      <ListNameFormatString></ListNameFormatString>
+      <AlternateTitle></AlternateTitle>
+      <Arc></Arc>
+      <World_Map_Loc>1330 759</World_Map_Loc>
+      <World_Map_Lord_Id>41</World_Map_Lord_Id>
+      <Turn_Themes>
+        <Item></Item>
+        <Item>Companions</Item>
+        <Item>Raid!</Item>
+        <Item>Binding Ties</Item>
+        <Item>Enemies Appear</Item>
+      </Turn_Themes>
+      <Battle_Themes>
+        <Item></Item>
+        <Item>Strike</Item>
+        <Item>Safeguard</Item>
+        <Item>Strike</Item>
+        <Item>Safeguard</Item>
+      </Battle_Themes>
+      <Battalion>3</Battalion>
+      <Text_Key>Tr3</Text_Key>
+      <Event_Data_Id>Tr3Intro</Event_Data_Id>
+      <Unranked>false</Unranked>
+      <Ranking_Turns>40</Ranking_Turns>
+      <Ranking_Combat>800</Ranking_Combat>
+      <Ranking_Exp>2800</Ranking_Exp>
+      <Ranking_Completion>10</Ranking_Completion>
+      <Preset_Data>
+        <Lord_Lvl>18</Lord_Lvl>
+        <Units>15</Units>
+        <Gold>0</Gold>
+        <Playtime>0</Playtime>
+      </Preset_Data>
+      <Progression_Ids>
+        <Item>Tr3</Item>
+      </Progression_Ids>
+    </Item>
+  </Asset>
+</XnaContent>

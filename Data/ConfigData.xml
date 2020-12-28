@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Config="TactileLibrary.Config">
+  <Asset Type="Config:ConfigData">
+    <Actor>
+      <ActorNameDelimiter>_</ActorNameDelimiter>
+      <BuildNameDelimiter>-</BuildNameDelimiter>
+      <HpMax>80</HpMax>
+      <PrimaryStatMax>30</PrimaryStatMax>
+      <HpValue>0.5</HpValue>
+      <LuckCap>30</LuckCap>
+      <LowHealthRate>0.4</LowHealthRate>
+      <LvlCap>20</LvlCap>
+      <Tier0LvlCap>10</Tier0LvlCap>
+      <PromotionLvl>10</PromotionLvl>
+      <LowestTier>0</LowestTier>
+      <ResetLevelOnPromotion>true</ResetLevelOnPromotion>
+      <PromotionSelectionMenu>true</PromotionSelectionMenu>
+      <ExpToLvl>100</ExpToLvl>
+      <ExpPerEnemy>100</ExpPerEnemy>
+      <ExpPerEnemyKillException>true</ExpPerEnemyKillException>
+      <ConserveWastedGrowths>true</ConserveWastedGrowths>
+      <ConservedGrowthMaxPerStat>50</ConservedGrowthMaxPerStat>
+      <ActorGainedHpHeal>true</ActorGainedHpHeal>
+      <CitizensGainExp>true</CitizensGainExp>
+      <SemifixedLevelsAtPreparations>true</SemifixedLevelsAtPreparations>
+      <SemifixedFirstLevelUp>true</SemifixedFirstLevelUp>
+      <NoEmptyLevels>true</NoEmptyLevels>
+      <GenericRandomLevelPercent>0.125</GenericRandomLevelPercent>
+      <GenericRandomLevelMax>4</GenericRandomLevelMax>
+      <GenericAutoWexp>true</GenericAutoWexp>
+      <GenericActorRandomAffinities>true</GenericActorRandomAffinities>
+      <StatLabelColoring>Averages</StatLabelColoring>
+      <StatColorsOnlyInPrep>false</StatColorsOnlyInPrep>
+      <OnlyPcStatColors>true</OnlyPcStatColors>
+      <GrowthAverageColorMin>0</GrowthAverageColorMin>
+      <GrowthAverageColorMed>30</GrowthAverageColorMed>
+      <GrowthAverageColorMax>60</GrowthAverageColorMax>
+      <ChildWeaponTypeAllowsParent>true</ChildWeaponTypeAllowsParent>
+      <ParentWeaponTypeAllowsChild>true</ParentWeaponTypeAllowsChild>
+      <ShowAllActorWeaponTypes>false</ShowAllActorWeaponTypes>
+      <NumItems>6</NumItems>
+      <AllowUnequip>true</AllowUnequip>
+      <OneSRank>true</OneSRank>
+      <SRankBonus>5</SRankBonus>
+      <CasualModeLives>3</CasualModeLives>
+    </Actor>
+    <BattleScene>
+      <HpCounterValues>2</HpCounterValues>
+      <StatusHpCounterValues>2</StatusHpCounterValues>
+      <MaxHpRows>2</MaxHpRows>
+      <HpTabsPerRow>50</HpTabsPerRow>
+      <HpGaugeTabWidth>3</HpGaugeTabWidth>
+      <HpGaugeTabHeight>6</HpGaugeTabHeight>
+      <BattleTransitionTime>30</BattleTransitionTime>
+      <BattlerMinScale>0.33</BattlerMinScale>
+      <BattleBgAlwaysVisible>true</BattleBgAlwaysVisible>
+      <ActionBackgroundToneWeight>192</ActionBackgroundToneWeight>
+      <ActionPlatformToneWeight>160</ActionPlatformToneWeight>
+      <ActionBattlerToneWeight>64</ActionBattlerToneWeight>
+      <ArenaBgTime>30</ArenaBgTime>
+      <ArenaBgFrames>3</ArenaBgFrames>
+    </BattleScene>
+    <Bgm>
+      <TitleTheme>Main Theme</TitleTheme>
+      <PreparationsTheme>Prepare to Charge</PreparationsTheme>
+      <ChapterTransitionTheme>Chapter Transition Humming</ChapterTransitionTheme>
+      <ArenaBattleTheme>Arena Battle</ArenaBattleTheme>
+      <StaffTheme>Curing</StaffTheme>
+      <AttackStaffTheme>Healing</AttackStaffTheme>
+      <DanceTheme>Poem of Breeze</DanceTheme>
+      <PromotionTheme>To the Heights</PromotionTheme>
+      <VictoryTheme>Winning Road</VictoryTheme>
+      <GameOverTheme>Game Over</GameOverTheme>
+      <AllyDeathTheme>Within Sadness</AllyDeathTheme>
+    </Bgm>
+  </Asset>
+</XnaContent>

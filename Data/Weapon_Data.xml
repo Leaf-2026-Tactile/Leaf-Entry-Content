@@ -1,0 +1,6047 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Generic="System.Collections.Generic">
+  <Asset Type="Generic:Dictionary[int,TactileLibrary.Data_Weapon]">
+    <Item>
+      <Key>1</Key>
+      <Value>
+        <Id>1</Id>
+        <Name>Bronze Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Cannot break or perform critical hits</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>-1</Uses>
+        <Cost>320</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>5</Mgt>
+        <Hit>90</Hit>
+        <Crt>-1</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>2</Key>
+      <Value>
+        <Id>2</Id>
+        <Name>Slim Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>25</Uses>
+        <Cost>24</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>6</Mgt>
+        <Hit>100</Hit>
+        <Crt>5</Crt>
+        <Wgt>2</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>3</Key>
+      <Value>
+        <Id>3</Id>
+        <Name>Iron Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>46</Uses>
+        <Cost>10</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>90</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>4</Key>
+      <Value>
+        <Id>4</Id>
+        <Name>Zanbatou</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>18</Uses>
+        <Cost>70</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 3 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>5</Key>
+      <Value>
+        <Id>5</Id>
+        <Name>Armorslayer</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>18</Uses>
+        <Cost>70</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 3 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>6</Key>
+      <Value>
+        <Id>6</Id>
+        <Name>Wo Dao</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>20</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class>16 51</Prf_Class>
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>80</Hit>
+        <Crt>40</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>7</Key>
+      <Value>
+        <Id>7</Id>
+        <Name>Poison Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Poisons target on hit</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>40</Uses>
+        <Cost>0</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>1</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>5</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>8</Key>
+      <Value>
+        <Id>8</Id>
+        <Name>Steel Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>7</Image_Index>
+        <Uses>30</Uses>
+        <Cost>28</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>9</Key>
+      <Value>
+        <Id>9</Id>
+        <Name>Iron Blade</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Uses>35</Uses>
+        <Cost>20</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>10</Key>
+      <Value>
+        <Id>10</Id>
+        <Name>Killing Edge</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Improves critical rate</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Uses>20</Uses>
+        <Cost>65</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>75</Hit>
+        <Crt>30</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>11</Key>
+      <Value>
+        <Id>11</Id>
+        <Name>Lancereaver</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Reverses weapon triangle</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>10</Image_Index>
+        <Uses>20</Uses>
+        <Cost>90</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Reaver</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>75</Hit>
+        <Crt>5</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>12</Key>
+      <Value>
+        <Id>12</Id>
+        <Name>Light Brand</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Imbued with Light magic</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>11</Image_Index>
+        <Uses>25</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>90</Hit>
+        <Crt>0</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>8</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Magic_At_Range</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>13</Key>
+      <Value>
+        <Id>13</Id>
+        <Name>Steel Blade</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>12</Image_Index>
+        <Uses>25</Uses>
+        <Cost>50</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>16</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>14</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>14</Key>
+      <Value>
+        <Id>14</Id>
+        <Name>Brave Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Allows consecutive attacks</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>13</Image_Index>
+        <Uses>30</Uses>
+        <Cost>160</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Brave</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>15</Key>
+      <Value>
+        <Id>15</Id>
+        <Name>Wind Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Imbued with Wind magic</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>14</Image_Index>
+        <Uses>20</Uses>
+        <Cost>140</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>7</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magic_At_Range</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>16</Key>
+      <Value>
+        <Id>16</Id>
+        <Name>Silver Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>15</Image_Index>
+        <Uses>20</Uses>
+        <Cost>75</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>15</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>17</Key>
+      <Value>
+        <Id>17</Id>
+        <Name>Silver Blade</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>16</Image_Index>
+        <Uses>15</Uses>
+        <Cost>120</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>18</Mgt>
+        <Hit>70</Hit>
+        <Crt>5</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>18</Key>
+      <Value>
+        <Id>18</Id>
+        <Name>Runesword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Drains HP with Dark magic</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>17</Image_Index>
+        <Uses>15</Uses>
+        <Cost>220</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Drains_HP</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>14</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>9</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>19</Key>
+      <Value>
+        <Id>19</Id>
+        <Name>Regal Blade</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Lck +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>18</Image_Index>
+        <Uses>25</Uses>
+        <Cost>600</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>84</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>20</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>20</Key>
+      <Value>
+        <Id>20</Id>
+        <Name>Claymore</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>19</Image_Index>
+        <Uses>45</Uses>
+        <Cost>150</Cost>
+        <Prf_Character>1</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>85</Hit>
+        <Crt>5</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 2 2 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>21</Key>
+      <Value>
+        <Id>21</Id>
+        <Name>Majestic Blade</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Grants skill "Nihil"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>20</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>1</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>26</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>16</Mgt>
+        <Hit>80</Hit>
+        <Crt>5</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>22</Key>
+      <Value>
+        <Id>22</Id>
+        <Name>Rook &amp; Jackal</Name>
+        <Full_Name>Rook and Jackal</Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Allows consecutive attacks</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>21</Image_Index>
+        <Uses>30</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>166</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits>
+          <Trait>Brave</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>17</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>18</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>23</Key>
+      <Value>
+        <Id>23</Id>
+        <Name>Eckesachs</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>3</ArticleIndex>
+        <Description>Pow +5, Skl +5, Lck +5</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>22</Image_Index>
+        <Uses>-1</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>156</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>91 92 93</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>25</Mgt>
+        <Hit>90</Hit>
+        <Crt>5</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 2 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>24</Key>
+      <Value>
+        <Id>24</Id>
+        <Name>Fine Sword</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Doubles weapon triangle effects</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Swords</Image_Name>
+        <Image_Index>23</Image_Index>
+        <Uses>20</Uses>
+        <Cost>48</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Doubles_WTA</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>8</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>1</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>31</Key>
+      <Value>
+        <Id>31</Id>
+        <Name>Bronze Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Cannot break or perform critical hits</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>-1</Uses>
+        <Cost>240</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>6</Mgt>
+        <Hit>80</Hit>
+        <Crt>-1</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>32</Key>
+      <Value>
+        <Id>32</Id>
+        <Name>Slim Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>25</Uses>
+        <Cost>20</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>90</Hit>
+        <Crt>5</Crt>
+        <Wgt>4</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>33</Key>
+      <Value>
+        <Id>33</Id>
+        <Name>Iron Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>45</Uses>
+        <Cost>8</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>34</Key>
+      <Value>
+        <Id>34</Id>
+        <Name>Javelin</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Can attack at range</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>20</Uses>
+        <Cost>20</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>8</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>35</Key>
+      <Value>
+        <Id>35</Id>
+        <Name>Horseslayer</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>18</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 3 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>36</Key>
+      <Value>
+        <Id>36</Id>
+        <Name>Heavy Spear</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>18</Uses>
+        <Cost>70</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 3 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>37</Key>
+      <Value>
+        <Id>37</Id>
+        <Name>Poison Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Poisons target on hit</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>40</Uses>
+        <Cost>0</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>1</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>6</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>38</Key>
+      <Value>
+        <Id>38</Id>
+        <Name>Steel Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>7</Image_Index>
+        <Uses>30</Uses>
+        <Cost>24</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>13</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>39</Key>
+      <Value>
+        <Id>39</Id>
+        <Name>Irn Grtlance</Name>
+        <Full_Name>Iron Greatlance</Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Uses>35</Uses>
+        <Cost>16</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>40</Key>
+      <Value>
+        <Id>40</Id>
+        <Name>Short Spear</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Can attack at range</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Uses>18</Uses>
+        <Cost>50</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>60</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>41</Key>
+      <Value>
+        <Id>41</Id>
+        <Name>Killer Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Improves critical rate</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>10</Image_Index>
+        <Uses>20</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>12</Mgt>
+        <Hit>70</Hit>
+        <Crt>30</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>42</Key>
+      <Value>
+        <Id>42</Id>
+        <Name>Axereaver</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Reverses weapon triangle</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>11</Image_Index>
+        <Uses>20</Uses>
+        <Cost>100</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Reaver</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>70</Hit>
+        <Crt>5</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>43</Key>
+      <Value>
+        <Id>43</Id>
+        <Name>Stl Grtlance</Name>
+        <Full_Name>Steel Greatlance</Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>12</Image_Index>
+        <Uses>25</Uses>
+        <Cost>40</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>17</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>16</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>44</Key>
+      <Value>
+        <Id>44</Id>
+        <Name>Brave Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Allows consecutive attacks</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>13</Image_Index>
+        <Uses>30</Uses>
+        <Cost>150</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Brave</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>14</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>45</Key>
+      <Value>
+        <Id>45</Id>
+        <Name>Flame Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Imbued with Fire magic</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>14</Image_Index>
+        <Uses>20</Uses>
+        <Cost>130</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>12</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>5</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magic_At_Range</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>46</Key>
+      <Value>
+        <Id>46</Id>
+        <Name>Silver Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>15</Image_Index>
+        <Uses>20</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>16</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>47</Key>
+      <Value>
+        <Id>47</Id>
+        <Name>Slv Grtlance</Name>
+        <Full_Name>Silver Greatlance</Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>16</Image_Index>
+        <Uses>15</Uses>
+        <Cost>100</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>19</Mgt>
+        <Hit>65</Hit>
+        <Crt>5</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>48</Key>
+      <Value>
+        <Id>48</Id>
+        <Name>Spear</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Can attack at range</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>17</Image_Index>
+        <Uses>15</Uses>
+        <Cost>210</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>14</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>49</Key>
+      <Value>
+        <Id>49</Id>
+        <Name>Rex Hasta</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Pow +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>18</Image_Index>
+        <Uses>25</Uses>
+        <Cost>600</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>81</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>21</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>50</Key>
+      <Value>
+        <Id>50</Id>
+        <Name>Pike</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>19</Image_Index>
+        <Uses>35</Uses>
+        <Cost>180</Cost>
+        <Prf_Character>41</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>80</Hit>
+        <Crt>5</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 2 2 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>51</Key>
+      <Value>
+        <Id>51</Id>
+        <Name>Winged Spear</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Grants skill "Guerilla"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>20</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>41</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>28</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>16</Mgt>
+        <Hit>90</Hit>
+        <Crt>10</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>52</Key>
+      <Value>
+        <Id>52</Id>
+        <Name>Heraldry</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>3</ArticleIndex>
+        <Description>Grants skill "Prestige"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>21</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>67</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>29</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>13</Mgt>
+        <Hit>70</Hit>
+        <Crt>5</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>53</Key>
+      <Value>
+        <Id>53</Id>
+        <Name>Heraldry</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>3</ArticleIndex>
+        <Description>Grants skill "Prestige"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>21</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>5</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>29</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>13</Mgt>
+        <Hit>70</Hit>
+        <Crt>5</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>54</Key>
+      <Value>
+        <Id>54</Id>
+        <Name>Fine Lance</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Doubles weapon triangle effects</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Lances</Image_Name>
+        <Image_Index>22</Image_Index>
+        <Uses>20</Uses>
+        <Cost>40</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Doubles_WTA</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>2</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>56</Key>
+      <Value>
+        <Id>56</Id>
+        <Name>Bronze Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Cannot break or perform critical hits</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>-1</Uses>
+        <Cost>160</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>75</Hit>
+        <Crt>-1</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>57</Key>
+      <Value>
+        <Id>57</Id>
+        <Name>Hatchet</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>25</Uses>
+        <Cost>16</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>8</Mgt>
+        <Hit>85</Hit>
+        <Crt>5</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>58</Key>
+      <Value>
+        <Id>58</Id>
+        <Name>Devil Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Sometimes damages wielder</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>20</Uses>
+        <Cost>44</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Cursed</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>20</Mgt>
+        <Hit>55</Hit>
+        <Crt>0</Crt>
+        <Wgt>18</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>8</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>59</Key>
+      <Value>
+        <Id>59</Id>
+        <Name>Iron Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>45</Uses>
+        <Cost>6</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>60</Key>
+      <Value>
+        <Id>60</Id>
+        <Name>Hand Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Can attack at range</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>20</Uses>
+        <Cost>15</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>60</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>61</Key>
+      <Value>
+        <Id>61</Id>
+        <Name>Halberd</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>18</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 3 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>62</Key>
+      <Value>
+        <Id>62</Id>
+        <Name>Hammer</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>18</Uses>
+        <Cost>50</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>60</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 3 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>63</Key>
+      <Value>
+        <Id>63</Id>
+        <Name>Poison Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Poisons target on hit</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>7</Image_Index>
+        <Uses>40</Uses>
+        <Cost>0</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>1</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>60</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>64</Key>
+      <Value>
+        <Id>64</Id>
+        <Name>Steel Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Uses>30</Uses>
+        <Cost>20</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>14</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>14</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>65</Key>
+      <Value>
+        <Id>65</Id>
+        <Name>Short Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Can attack at range</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Uses>18</Uses>
+        <Cost>40</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>12</Mgt>
+        <Hit>55</Hit>
+        <Crt>0</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>66</Key>
+      <Value>
+        <Id>66</Id>
+        <Name>Killer Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Improves critical rate</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>10</Image_Index>
+        <Uses>20</Uses>
+        <Cost>50</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>12</Mgt>
+        <Hit>65</Hit>
+        <Crt>30</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>67</Key>
+      <Value>
+        <Id>67</Id>
+        <Name>Swordreaver</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Reverses weapon triangle</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>11</Image_Index>
+        <Uses>20</Uses>
+        <Cost>110</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Reaver</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>65</Hit>
+        <Crt>5</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>68</Key>
+      <Value>
+        <Id>68</Id>
+        <Name>Swordslayer</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Effective against swordsmen</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>12</Image_Index>
+        <Uses>18</Uses>
+        <Cost>180</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Reaver</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 2 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>69</Key>
+      <Value>
+        <Id>69</Id>
+        <Name>Brave Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Allows consecutive attacks</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>13</Image_Index>
+        <Uses>30</Uses>
+        <Cost>140</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Brave</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>12</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>16</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>70</Key>
+      <Value>
+        <Id>70</Id>
+        <Name>Bolt Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Imbued with Thunder magic</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>14</Image_Index>
+        <Uses>20</Uses>
+        <Cost>120</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>13</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>14</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>6</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magic_At_Range</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>71</Key>
+      <Value>
+        <Id>71</Id>
+        <Name>Silver Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>15</Image_Index>
+        <Uses>20</Uses>
+        <Cost>50</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>17</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>72</Key>
+      <Value>
+        <Id>72</Id>
+        <Name>Tomahawk</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Can attack at range</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>16</Image_Index>
+        <Uses>15</Uses>
+        <Cost>200</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>15</Mgt>
+        <Hit>65</Hit>
+        <Crt>5</Crt>
+        <Wgt>16</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>73</Key>
+      <Value>
+        <Id>73</Id>
+        <Name>Basilikos</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Skl +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>17</Image_Index>
+        <Uses>25</Uses>
+        <Cost>600</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>82</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>22</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>74</Key>
+      <Value>
+        <Id>74</Id>
+        <Name>Bearded Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>18</Image_Index>
+        <Uses>40</Uses>
+        <Cost>180</Cost>
+        <Prf_Character>26</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>80</Hit>
+        <Crt>10</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 2 2 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>75</Key>
+      <Value>
+        <Id>75</Id>
+        <Name>Bonereaver</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Grants skill "Nosferatu"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>19</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>26</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>27</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>18</Mgt>
+        <Hit>70</Hit>
+        <Crt>15</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>76</Key>
+      <Value>
+        <Id>76</Id>
+        <Name>Vendetta</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>3</ArticleIndex>
+        <Description>Grants skill "Vendetta"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>20</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>77</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>31</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>17</Mgt>
+        <Hit>65</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>77</Key>
+      <Value>
+        <Id>77</Id>
+        <Name>Fine Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Doubles weapon triangle effects</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>21</Image_Index>
+        <Uses>20</Uses>
+        <Cost>32</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Doubles_WTA</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>78</Key>
+      <Value>
+        <Id>78</Id>
+        <Name>Battle Axe</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Axes</Image_Name>
+        <Image_Index>22</Image_Index>
+        <Uses>15</Uses>
+        <Cost>80</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>20</Mgt>
+        <Hit>60</Hit>
+        <Crt>5</Crt>
+        <Wgt>17</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>3</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>81</Key>
+      <Value>
+        <Id>81</Id>
+        <Name>Bronze Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Cannot break or perform critical hits</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>-1</Uses>
+        <Cost>400</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>4</Mgt>
+        <Hit>85</Hit>
+        <Crt>-1</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>82</Key>
+      <Value>
+        <Id>82</Id>
+        <Name>Short Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>25</Uses>
+        <Cost>30</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>5</Mgt>
+        <Hit>95</Hit>
+        <Crt>5</Crt>
+        <Wgt>3</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>83</Key>
+      <Value>
+        <Id>83</Id>
+        <Name>Iron Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>45</Uses>
+        <Cost>12</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>84</Key>
+      <Value>
+        <Id>84</Id>
+        <Name>Poison Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Poisons target on hit</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>40</Uses>
+        <Cost>0</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>1</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>4</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>85</Key>
+      <Value>
+        <Id>85</Id>
+        <Name>Steel Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>7</Image_Index>
+        <Uses>30</Uses>
+        <Cost>32</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>86</Key>
+      <Value>
+        <Id>86</Id>
+        <Name>Iron Arch</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Uses>35</Uses>
+        <Cost>24</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>87</Key>
+      <Value>
+        <Id>87</Id>
+        <Name>Killer Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Improves critical rate</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Uses>20</Uses>
+        <Cost>70</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>75</Hit>
+        <Crt>30</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>88</Key>
+      <Value>
+        <Id>88</Id>
+        <Name>Steel Arch</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>10</Image_Index>
+        <Uses>25</Uses>
+        <Cost>70</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>15</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>89</Key>
+      <Value>
+        <Id>89</Id>
+        <Name>Brave Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Allows consecutive attacks</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>11</Image_Index>
+        <Uses>30</Uses>
+        <Cost>180</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Brave</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>90</Key>
+      <Value>
+        <Id>90</Id>
+        <Name>Silver Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>12</Image_Index>
+        <Uses>20</Uses>
+        <Cost>80</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>14</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>91</Key>
+      <Value>
+        <Id>91</Id>
+        <Name>Silver Arch</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>13</Image_Index>
+        <Uses>15</Uses>
+        <Cost>150</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>17</Mgt>
+        <Hit>65</Hit>
+        <Crt>5</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>92</Key>
+      <Value>
+        <Id>92</Id>
+        <Name>Reinefleche</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Res +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>14</Image_Index>
+        <Uses>25</Uses>
+        <Cost>600</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>86</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>19</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>93</Key>
+      <Value>
+        <Id>93</Id>
+        <Name>Swift</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>3</ArticleIndex>
+        <Description>Allows consecutive attacks</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>15</Image_Index>
+        <Uses>40</Uses>
+        <Cost>120</Cost>
+        <Prf_Character>8</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Brave</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>5</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>94</Key>
+      <Value>
+        <Id>94</Id>
+        <Name>Hunting Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>16</Image_Index>
+        <Uses>18</Uses>
+        <Cost>80</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 4 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>95</Key>
+      <Value>
+        <Id>95</Id>
+        <Name>Feedback Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>17</Image_Index>
+        <Uses>18</Uses>
+        <Cost>95</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 2 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>96</Key>
+      <Value>
+        <Id>96</Id>
+        <Name>Ballista</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>10</Uses>
+        <Cost>150</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Ballista</Trait>
+          <Trait>Ignores_Pow</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>20</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>10</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>0</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>97</Key>
+      <Value>
+        <Id>97</Id>
+        <Name>Killer Ballista</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Improves critical rate</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>5</Uses>
+        <Cost>500</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Ballista</Trait>
+          <Trait>Ignores_Pow</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>27</Mgt>
+        <Hit>65</Hit>
+        <Crt>10</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>10</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>0</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>98</Key>
+      <Value>
+        <Id>98</Id>
+        <Name>Heavy Ballista</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>5</Uses>
+        <Cost>600</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Ballista</Trait>
+          <Trait>Ignores_Pow</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>30</Mgt>
+        <Hit>60</Hit>
+        <Crt>0</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>15</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>0</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>99</Key>
+      <Value>
+        <Id>99</Id>
+        <Name>Fine Bow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Doubles weapon triangle effects</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Bows</Image_Name>
+        <Image_Index>18</Image_Index>
+        <Uses>20</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Doubles_WTA</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>4</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>101</Key>
+      <Value>
+        <Id>101</Id>
+        <Name>Fire</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Fire</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>40</Uses>
+        <Cost>14</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>6</Mgt>
+        <Hit>90</Hit>
+        <Crt>0</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>5</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>102</Key>
+      <Value>
+        <Id>102</Id>
+        <Name>Elfire</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Fire</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>30</Uses>
+        <Cost>25</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>8</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>5</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>103</Key>
+      <Value>
+        <Id>103</Id>
+        <Name>Arcfire</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Fire</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>20</Uses>
+        <Cost>90</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>5</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 2 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>104</Key>
+      <Value>
+        <Id>104</Id>
+        <Name>Quake</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Reverses and doubles Anima triangle</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Fire</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>15</Uses>
+        <Cost>200</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Reaver</Trait>
+          <Trait>Doubles_WTA</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>12</Mgt>
+        <Hit>75</Hit>
+        <Crt>5</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>5</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>105</Key>
+      <Value>
+        <Id>105</Id>
+        <Name>Meteor</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Fire</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>5</Uses>
+        <Cost>490</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>13</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>7</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>5</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>106</Key>
+      <Value>
+        <Id>106</Id>
+        <Name>Volcanon</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Fire</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>20</Uses>
+        <Cost>100</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>15</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>5</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>107</Key>
+      <Value>
+        <Id>107</Id>
+        <Name>Srng Tongue</Name>
+        <Full_Name>Searing Tongue</Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Def +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Fire</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>25</Uses>
+        <Cost>1000</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>85</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>19</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>5</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>111</Key>
+      <Value>
+        <Id>111</Id>
+        <Name>Thunder</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Thunder</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>40</Uses>
+        <Cost>16</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>85</Hit>
+        <Crt>5</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>6</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>112</Key>
+      <Value>
+        <Id>112</Id>
+        <Name>Elthunder</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Thunder</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>30</Uses>
+        <Cost>30</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>80</Hit>
+        <Crt>5</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>6</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>113</Key>
+      <Value>
+        <Id>113</Id>
+        <Name>Arcthunder</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Thunder</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>20</Uses>
+        <Cost>100</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>12</Mgt>
+        <Hit>70</Hit>
+        <Crt>5</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>6</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 2 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>114</Key>
+      <Value>
+        <Id>114</Id>
+        <Name>Storm</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Reverses and doubles Anima triangle</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Thunder</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>15</Uses>
+        <Cost>220</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Reaver</Trait>
+          <Trait>Doubles_WTA</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>13</Mgt>
+        <Hit>70</Hit>
+        <Crt>10</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>6</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>115</Key>
+      <Value>
+        <Id>115</Id>
+        <Name>Bolting</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Thunder</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>5</Uses>
+        <Cost>500</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>14</Mgt>
+        <Hit>60</Hit>
+        <Crt>5</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>7</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>6</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>116</Key>
+      <Value>
+        <Id>116</Id>
+        <Name>Thoron</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Thunder</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>20</Uses>
+        <Cost>110</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>16</Mgt>
+        <Hit>75</Hit>
+        <Crt>5</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>6</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>117</Key>
+      <Value>
+        <Id>117</Id>
+        <Name>Chn Lgtning</Name>
+        <Full_Name>Chained Lightning</Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Def +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Thunder</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>25</Uses>
+        <Cost>1000</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>85</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>20</Mgt>
+        <Hit>80</Hit>
+        <Crt>15</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>6</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>121</Key>
+      <Value>
+        <Id>121</Id>
+        <Name>Wind</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>40</Uses>
+        <Cost>12</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>5</Mgt>
+        <Hit>95</Hit>
+        <Crt>0</Crt>
+        <Wgt>4</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>122</Key>
+      <Value>
+        <Id>122</Id>
+        <Name>Elwind</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>30</Uses>
+        <Cost>20</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>90</Hit>
+        <Crt>0</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>123</Key>
+      <Value>
+        <Id>123</Id>
+        <Name>Arcwind</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>20</Uses>
+        <Cost>80</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>2</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 2 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>124</Key>
+      <Value>
+        <Id>124</Id>
+        <Name>Fimbulvetr</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Reverses and doubles Anima triangle</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>15</Uses>
+        <Cost>180</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Reaver</Trait>
+          <Trait>Doubles_WTA</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>80</Hit>
+        <Crt>5</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>125</Key>
+      <Value>
+        <Id>125</Id>
+        <Name>Tornado</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>5</Uses>
+        <Cost>480</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>7</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>126</Key>
+      <Value>
+        <Id>126</Id>
+        <Name>Excalibur</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>20</Uses>
+        <Cost>90</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>14</Mgt>
+        <Hit>85</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>127</Key>
+      <Value>
+        <Id>127</Id>
+        <Name>Hrfrost Beam</Name>
+        <Full_Name>Hoarfrost Beam</Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Spd +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>25</Uses>
+        <Cost>1000</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>83</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>17</Mgt>
+        <Hit>90</Hit>
+        <Crt>10</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>128</Key>
+      <Value>
+        <Id>128</Id>
+        <Name>Cyclone</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Grants skill "Cyclone"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Wind</Image_Name>
+        <Image_Index>7</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>68</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>30</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>11</Mgt>
+        <Hit>95</Hit>
+        <Crt>5</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>7</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>131</Key>
+      <Value>
+        <Id>131</Id>
+        <Name>Lightning</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Light</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>40</Uses>
+        <Cost>18</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>5</Mgt>
+        <Hit>100</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>8</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>132</Key>
+      <Value>
+        <Id>132</Id>
+        <Name>Shine</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Light</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>30</Uses>
+        <Cost>35</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>7</Mgt>
+        <Hit>95</Hit>
+        <Crt>5</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>8</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>133</Key>
+      <Value>
+        <Id>133</Id>
+        <Name>Divine</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Grants skill "Smite"</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Light</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>25</Uses>
+        <Cost>50</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>125</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>9</Mgt>
+        <Hit>70</Hit>
+        <Crt>10</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>8</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>134</Key>
+      <Value>
+        <Id>134</Id>
+        <Name>Resire</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Drains target's HP</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Light</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>15</Uses>
+        <Cost>240</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Drains_HP</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>8</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>135</Key>
+      <Value>
+        <Id>135</Id>
+        <Name>Purge</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Light</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>5</Uses>
+        <Cost>600</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>85</Hit>
+        <Crt>5</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>7</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>8</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>136</Key>
+      <Value>
+        <Id>136</Id>
+        <Name>Aura</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Light</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>20</Uses>
+        <Cost>130</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>13</Mgt>
+        <Hit>90</Hit>
+        <Crt>5</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>8</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>137</Key>
+      <Value>
+        <Id>137</Id>
+        <Name>Luce</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Lck +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Light</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>25</Uses>
+        <Cost>1200</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>84</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>15</Mgt>
+        <Hit>95</Hit>
+        <Crt>25</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>8</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>141</Key>
+      <Value>
+        <Id>141</Id>
+        <Name>Shade</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dark</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>40</Uses>
+        <Cost>20</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>8</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>9</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>142</Key>
+      <Value>
+        <Id>142</Id>
+        <Name>Flux</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dark</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>30</Uses>
+        <Cost>40</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>75</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>9</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>143</Key>
+      <Value>
+        <Id>143</Id>
+        <Name>Worm</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Cannot counter or be countered</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dark</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>25</Uses>
+        <Cost>60</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>14</Mgt>
+        <Hit>65</Hit>
+        <Crt>5</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>9</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>144</Key>
+      <Value>
+        <Id>144</Id>
+        <Name>Hekat</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Ignores resistance</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dark</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>15</Uses>
+        <Cost>230</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Ignores_Def</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>50</Hit>
+        <Crt>20</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>9</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>145</Key>
+      <Value>
+        <Id>145</Id>
+        <Name>Eclipse</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Halves target's HP</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dark</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>5</Uses>
+        <Cost>800</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Halves_HP</Trait>
+        </Traits>
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>55</Hit>
+        <Crt>0</Crt>
+        <Wgt>20</Wgt>
+        <Min_Range>3</Min_Range>
+        <Max_Range>7</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>9</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>146</Key>
+      <Value>
+        <Id>146</Id>
+        <Name>Fenrir</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dark</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>20</Uses>
+        <Cost>150</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>17</Mgt>
+        <Hit>70</Hit>
+        <Crt>0</Crt>
+        <Wgt>12</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>9</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>147</Key>
+      <Value>
+        <Id>147</Id>
+        <Name>Gespenst</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Res +3</Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dark</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>25</Uses>
+        <Cost>1400</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>86</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>23</Mgt>
+        <Hit>80</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>9</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>151</Key>
+      <Value>
+        <Id>151</Id>
+        <Name>Heal</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Restores HP to an adjacent ally.</Description>
+        <Quick_Desc>Restores HP.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>30</Uses>
+        <Cost>20</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Heals</Trait>
+        </Staff_Traits>
+        <Mgt>10</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>3</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>11</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>152</Key>
+      <Value>
+        <Id>152</Id>
+        <Name>Mend</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Restores much HP to adjacent ally</Description>
+        <Quick_Desc>Heals an
+ally a lot.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>20</Uses>
+        <Cost>50</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Heals</Trait>
+        </Staff_Traits>
+        <Mgt>25</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>3</WExp>
+        <Staff_Exp>15</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>153</Key>
+      <Value>
+        <Id>153</Id>
+        <Name>Recover</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Completely restores HP of adjacent ally</Description>
+        <Quick_Desc>Heals an
+ally fully.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>2</Image_Index>
+        <Uses>15</Uses>
+        <Cost>150</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Heals</Trait>
+        </Staff_Traits>
+        <Mgt>255</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>3</WExp>
+        <Staff_Exp>22</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>154</Key>
+      <Value>
+        <Id>154</Id>
+        <Name>Physic</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Restores HP to a distant ally</Description>
+        <Quick_Desc>Heals an ally
+from a distance.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>3</Image_Index>
+        <Uses>15</Uses>
+        <Cost>250</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Heals</Trait>
+        </Staff_Traits>
+        <Mgt>10</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>3</WExp>
+        <Staff_Exp>17</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>155</Key>
+      <Value>
+        <Id>155</Id>
+        <Name>Fortify</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Restores HP to nearby allies</Description>
+        <Quick_Desc>Heals all allies
+in range.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>4</Image_Index>
+        <Uses>8</Uses>
+        <Cost>1000</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Hits_All_in_Range</Trait>
+        </Traits>
+        <Staff_Traits>
+          <Trait>Heals</Trait>
+        </Staff_Traits>
+        <Mgt>10</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>5</WExp>
+        <Staff_Exp>60</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>156</Key>
+      <Value>
+        <Id>156</Id>
+        <Name>Flare</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Reveals target area for friend and foe</Description>
+        <Quick_Desc>Lights an area.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>5</Image_Index>
+        <Uses>8</Uses>
+        <Cost>120</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Torch</Trait>
+        </Staff_Traits>
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>5</WExp>
+        <Staff_Exp>15</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>157</Key>
+      <Value>
+        <Id>157</Id>
+        <Name>Unlock</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Opens a locked door from a distance</Description>
+        <Quick_Desc>Unlocks a door.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>6</Image_Index>
+        <Uses>10</Uses>
+        <Cost>130</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits>
+          <Trait>Unlock</Trait>
+        </Staff_Traits>
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>4</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>5</WExp>
+        <Staff_Exp>17</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>158</Key>
+      <Value>
+        <Id>158</Id>
+        <Name>Restore</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Banishes afflictions from adjacent ally</Description>
+        <Quick_Desc>Restores an
+ally's status.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>7</Image_Index>
+        <Uses>10</Uses>
+        <Cost>200</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove>1 2 3 4 5</Status_Remove>
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>3</WExp>
+        <Staff_Exp>20</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>159</Key>
+      <Value>
+        <Id>159</Id>
+        <Name>Hammerne</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Restores the item of an adjacent ally</Description>
+        <Quick_Desc>Repairs a weapon,
+tome, or staff.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>8</Image_Index>
+        <Uses>5</Uses>
+        <Cost>900</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Repair</Trait>
+        </Staff_Traits>
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>8</WExp>
+        <Staff_Exp>40</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>160</Key>
+      <Value>
+        <Id>160</Id>
+        <Name>Barrier</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Temporarily protects ally from magic</Description>
+        <Quick_Desc>Boosts an
+ally's resistance.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>9</Image_Index>
+        <Uses>15</Uses>
+        <Cost>150</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Barrier</Trait>
+        </Staff_Traits>
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>11</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>4</WExp>
+        <Staff_Exp>17</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>161</Key>
+      <Value>
+        <Id>161</Id>
+        <Name>Silence</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Temporarily stop enemy from casting</Description>
+        <Quick_Desc>Seals an
+enemy's magic.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>10</Image_Index>
+        <Uses>7</Uses>
+        <Cost>300</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>2</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>40</Hit>
+        <Crt>0</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>C</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>5</WExp>
+        <Staff_Exp>30</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>162</Key>
+      <Value>
+        <Id>162</Id>
+        <Name>Sleep</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Temporarily renders enemy unconscious</Description>
+        <Quick_Desc>Sends an enemy
+to sleep.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>11</Image_Index>
+        <Uses>5</Uses>
+        <Cost>450</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>3</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>20</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>5</WExp>
+        <Staff_Exp>35</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>163</Key>
+      <Value>
+        <Id>163</Id>
+        <Name>Berserk</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Temporarily drive enemy mad with rage</Description>
+        <Quick_Desc>Makes an enemy
+attack randomly.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>12</Image_Index>
+        <Uses>3</Uses>
+        <Cost>800</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>4</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>9</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>5</WExp>
+        <Staff_Exp>40</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>164</Key>
+      <Value>
+        <Id>164</Id>
+        <Name>Recall</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Teleports a distant ally to your side</Description>
+        <Quick_Desc>Brings an ally
+to an adjacent tile.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>13</Image_Index>
+        <Uses>5</Uses>
+        <Cost>600</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Rescue</Trait>
+        </Staff_Traits>
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>8</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>B</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>7</WExp>
+        <Staff_Exp>40</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>165</Key>
+      <Value>
+        <Id>165</Id>
+        <Name>Warp</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Teleports a nearby ally to target area</Description>
+        <Quick_Desc>Teleports an
+ally away.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>14</Image_Index>
+        <Uses>5</Uses>
+        <Cost>1500</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Warp</Trait>
+        </Staff_Traits>
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>13</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>7</WExp>
+        <Staff_Exp>85</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>166</Key>
+      <Value>
+        <Id>166</Id>
+        <Name>Super Fix</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Completely restores HP of distant ally</Description>
+        <Quick_Desc>Fully heals an ally
+from a distance.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>15</Image_Index>
+        <Uses>20</Uses>
+        <Cost>0</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove>1 2 3 4 5</Status_Remove>
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits>
+          <Trait>Heals</Trait>
+        </Staff_Traits>
+        <Mgt>255</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>5</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>S</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>35</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>167</Key>
+      <Value>
+        <Id>167</Id>
+        <Name>Fix</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>3</ArticleIndex>
+        <Description>Heals a nearby ally and cures poison</Description>
+        <Quick_Desc>Restores HP and
+cures poison.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>16</Image_Index>
+        <Uses>30</Uses>
+        <Cost>0</Cost>
+        <Prf_Character>6</Prf_Character>
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict />
+        <Status_Remove>1</Status_Remove>
+        <Can_Sell>false</Can_Sell>
+        <Traits>
+          <Trait>Thrown</Trait>
+        </Traits>
+        <Staff_Traits>
+          <Trait>Heals</Trait>
+        </Staff_Traits>
+        <Mgt>15</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>1</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>2</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>None</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>3</WExp>
+        <Staff_Exp>20</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>168</Key>
+      <Value>
+        <Id>168</Id>
+        <Name>Awareness</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Temporarily protects ally from skills</Description>
+        <Quick_Desc>Grants an ally
+"Nihil".</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>17</Image_Index>
+        <Uses>8</Uses>
+        <Cost>1200</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>6</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>10</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>6</WExp>
+        <Staff_Exp>50</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>169</Key>
+      <Value>
+        <Id>169</Id>
+        <Name>Slow</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Temporarily reduce enemy's mobility</Description>
+        <Quick_Desc>Slows an enemy's
+movements.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>18</Image_Index>
+        <Uses>10</Uses>
+        <Cost>150</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>5</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>50</Hit>
+        <Crt>0</Crt>
+        <Wgt>7</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>5</Max_Range>
+        <Mag_Range>true</Mag_Range>
+        <No_Counter>true</No_Counter>
+        <Long_Range>true</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>D</Rank>
+        <Attack_Type>Magical</Attack_Type>
+        <WExp>3</WExp>
+        <Staff_Exp>20</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>170</Key>
+      <Value>
+        <Id>170</Id>
+        <Name>Renewal</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description>Temporarily heals ally each turn</Description>
+        <Quick_Desc>Ally recovers
+HP at the start
+of each turn.</Quick_Desc>
+        <Image_Name>Staves</Image_Name>
+        <Image_Index>19</Image_Index>
+        <Uses>20</Uses>
+        <Cost>40</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills />
+        <Status_Inflict>8</Status_Inflict>
+        <Status_Remove />
+        <Can_Sell>true</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>0</Mgt>
+        <Hit>0</Hit>
+        <Crt>0</Crt>
+        <Wgt>6</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>10</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>E</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>2</WExp>
+        <Staff_Exp>10</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>191</Key>
+      <Value>
+        <Id>191</Id>
+        <Name>Fire Breath</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dragon</Image_Name>
+        <Image_Index>0</Image_Index>
+        <Uses>-1</Uses>
+        <Cost>0</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>87</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>20</Mgt>
+        <Hit>100</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>11</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+    <Item>
+      <Key>192</Key>
+      <Value>
+        <Id>192</Id>
+        <Name>Flame Stone</Name>
+        <Full_Name></Full_Name>
+        <ArticleIndex>0</ArticleIndex>
+        <Description></Description>
+        <Quick_Desc></Quick_Desc>
+        <Image_Name>Dragon</Image_Name>
+        <Image_Index>1</Image_Index>
+        <Uses>-1</Uses>
+        <Cost>0</Cost>
+        <Prf_Character />
+        <Prf_Class />
+        <Prf_Type />
+        <Skills>87</Skills>
+        <Status_Inflict />
+        <Status_Remove />
+        <Can_Sell>false</Can_Sell>
+        <Traits />
+        <Staff_Traits />
+        <Mgt>10</Mgt>
+        <Hit>100</Hit>
+        <Crt>0</Crt>
+        <Wgt>15</Wgt>
+        <Min_Range>1</Min_Range>
+        <Max_Range>1</Max_Range>
+        <Mag_Range>false</Mag_Range>
+        <No_Counter>false</No_Counter>
+        <Long_Range>false</Long_Range>
+        <Main_Type>11</Main_Type>
+        <Scnd_Type>0</Scnd_Type>
+        <Rank>A</Rank>
+        <Attack_Type>Physical</Attack_Type>
+        <WExp>1</WExp>
+        <Staff_Exp>0</Staff_Exp>
+        <Effectiveness>1 1 1 1 1 1 1 1 1 1 1</Effectiveness>
+      </Value>
+    </Item>
+  </Asset>
+</XnaContent>

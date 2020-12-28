@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent>
+  <Asset Type="TactileLibrary.Map_Unit_Data">
+    <Units>
+      <Item>
+        <Key>4 3</Key>
+        <Value>
+          <type>character</type><identifier></identifier>
+          <data>1|Actor ID
+1|Team
+0|AI Priority
+0|AI Mission</data>
+        </Value>
+      </Item>
+      <Item>
+        <Key>8 3</Key>
+        <Value>
+          <type>character</type><identifier></identifier>
+          <data>101|Actor ID
+1|Team
+0|AI Priority
+0|AI Mission</data>
+        </Value>
+      </Item>
+      <Item>
+        <Key>2 20</Key>
+        <Value>
+          <type>character</type><identifier></identifier>
+          <data>8|Actor ID
+1|Team
+0|AI Priority
+0|AI Mission</data>
+        </Value>
+      </Item>
+      <Item>
+        <Key>7 2</Key>
+        <Value>
+          <type>character</type><identifier></identifier>
+          <data>16|Actor ID
+1|Team
+0|AI Priority
+0|AI Mission</data>
+        </Value>
+      </Item>
+      <Item>
+        <Key>4 18</Key>
+        <Value>
+          <type>character</type><identifier></identifier>
+          <data>172|Actor ID
+2|Team
+0|AI Priority
+500|AI Mission</data>
+        </Value>
+      </Item>
+      <Item>
+        <Key>6 18</Key>
+        <Value>
+          <type>character</type><identifier></identifier>
+          <data>171|Actor ID
+2|Team
+0|AI Priority
+500|AI Mission</data>
+        </Value>
+      </Item>
+    </Units>
+    <Reinforcements />
+  </Asset>
+</XnaContent>

@@ -1,0 +1,5723 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Generic="System.Collections.Generic" xmlns:Palette="TactileLibrary.Palette">
+  <Asset Type="Generic:Dictionary[string,Palette:RecolorData]">
+    <Item>
+      <Key>Uther</Key>
+      <Value>
+        <Name>Uther</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0627451</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF7377E9</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.470588237</YellowLight>
+                <BlueShadow>0.1764706</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFECC380</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.1655</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF5B9163</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.274509817</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC3701D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Marcus</Key>
+      <Value>
+        <Name>Marcus</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFCD77C9</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.372549027</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE97617</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.101960786</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF70B8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Harken</Key>
+      <Value>
+        <Name>Harken</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.807843149</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFE0DA20</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.03529412</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF29D5BE</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Isadora</Key>
+      <Value>
+        <Name>Isadora</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFC8C8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.403921574</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF457AF3</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Eagler</Key>
+      <Value>
+        <Name>Eagler</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.7529412</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF729696</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.25000003</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF3CDF90</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.326</YellowLight>
+                <BlueShadow>0.1305</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC8B848</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Madelyn</Key>
+      <Value>
+        <Name>Madelyn</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.447058827</YellowLight>
+                <BlueShadow>0.08235294</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFEEC934</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.003921569</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFAF4949</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Gold Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF8F808</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.3955</YellowLight>
+                <BlueShadow>0.27</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF9D8155</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Toni</Key>
+      <Value>
+        <Name>Toni</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.101960786</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF1963B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.6458823</YellowLight>
+                <BlueShadow>0.0100884018</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF8C090</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.09019608</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF39C55F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.3865</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE2C98E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Hassar</Key>
+      <Value>
+        <Name>Hassar</Name>
+        <Recolors>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF5C9E9D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.5372549</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF2A9E60</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.3019608</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF06050</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0600000024</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFBCB770</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Cybil</Key>
+      <Value>
+        <Name>Cybil</Name>
+        <Recolors>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0405000038</YellowLight>
+                <BlueShadow>0.120000005</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF3E9DEA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0225</YellowLight>
+                <BlueShadow>0.27</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFAC846E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC2E2D0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus Mane</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.841</YellowLight>
+                <BlueShadow>0.215500012</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF1A96A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09411765</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF5898D8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Magnus</Key>
+      <Value>
+        <Name>Magnus</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09803922</YellowLight>
+                <BlueShadow>0.08235294</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF6E6760</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09411765</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.443137258</OriginalLightness>
+                <BaseColor>FF59CD3F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09019608</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.333333343</OriginalLightness>
+                <BaseColor>FFE1CC97</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Eiry</Key>
+      <Value>
+        <Name>Eiry</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.211764708</YellowLight>
+                <BlueShadow>0.05490196</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFC0160C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.465500027</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF686868</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.13333334</YellowLight>
+                <BlueShadow>0.1882353</BlueShadow>
+                <OriginalLightness>0.203921571</OriginalLightness>
+                <BaseColor>FFD9B7C2</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Gold Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF2D190</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Leonard</Key>
+      <Value>
+        <Name>Leonard</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF4BB5A7</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.349019617</YellowLight>
+                <BlueShadow>0.003921569</BlueShadow>
+                <OriginalLightness>0.427450985</OriginalLightness>
+                <BaseColor>FFAEAB06</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Rogue Main</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.08235294</YellowLight>
+                <BlueShadow>0.121568628</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF8F58DC</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FF968F0C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Bennet</Key>
+      <Value>
+        <Name>Bennet</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0627451</YellowLight>
+                <BlueShadow>0.117647059</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFEB8811</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0235294122</YellowLight>
+                <BlueShadow>0.129411772</BlueShadow>
+                <OriginalLightness>0.23137255</OriginalLightness>
+                <BaseColor>FFA67B42</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Wallace</Key>
+      <Value>
+        <Name>Wallace</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.06666667</YellowLight>
+                <BlueShadow>0.03529412</BlueShadow>
+                <OriginalLightness>0.247058824</OriginalLightness>
+                <BaseColor>FFBBBBBB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>General Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.51</YellowLight>
+                <BlueShadow>0.1305</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFD0B070</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0627451</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBA5C22</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.105882354</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.137254909</OriginalLightness>
+                <BaseColor>FF98A0B8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Abelia</Key>
+      <Value>
+        <Name>Abelia</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.7647059</YellowLight>
+                <BlueShadow>0.113725491</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFF1EC7D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.06666667</YellowLight>
+                <BlueShadow>0.0235294122</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC79156</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.5955</YellowLight>
+                <BlueShadow>0.1305</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF90A848</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Chester</Key>
+      <Value>
+        <Name>Chester</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.345098048</YellowLight>
+                <BlueShadow>0.0196078438</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDC6348</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.239215687</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8353D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.25000003</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF6F6686</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Roeis</Key>
+      <Value>
+        <Name>Roeis</Name>
+        <Recolors>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.345098048</YellowLight>
+                <BlueShadow>0.101960786</BlueShadow>
+                <OriginalLightness>0.443137258</OriginalLightness>
+                <BaseColor>FFB9C1BE</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.294117659</YellowLight>
+                <BlueShadow>0.113725491</BlueShadow>
+                <OriginalLightness>0.3882353</OriginalLightness>
+                <BaseColor>FFE8A29E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Gold Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFB1A419</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Hyde</Key>
+      <Value>
+        <Name>Hyde</Name>
+        <Recolors>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA4B2C0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Clothes</Item>
+                <Item>Justice Main</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0784313753</YellowLight>
+                <BlueShadow>0.137254909</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF686CA4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFF4ED50</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.1005</YellowLight>
+                <BlueShadow>0.21100001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC37235</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Fargus</Key>
+      <Value>
+        <Name>Fargus</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.329411775</YellowLight>
+                <BlueShadow>0.172549024</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF9B74AA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Gold Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0270000026</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF8F808</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Colorize Metal</Key>
+            <Value>
+              <OtherNames>
+                <Item>Pirate Axe</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.2627451</YellowLight>
+                <BlueShadow>0.08235294</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD2C4BC</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE9C7EF</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Tristan</Key>
+      <Value>
+        <Name>Tristan</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.6392157</YellowLight>
+                <BlueShadow>0.101960786</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF408000</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.7565</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF8B880</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF6F80D1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Celeste</Key>
+      <Value>
+        <Name>Celeste</Name>
+        <Recolors>
+          <Item>
+            <Key>Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.329411775</YellowLight>
+                <BlueShadow>0.160784319</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF346C66</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.003921569</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF9B939B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Zweihander Sword</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.05490196</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBCD8F4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Shen</Key>
+      <Value>
+        <Name>Shen</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.05490196</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF907048</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Clothes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.03137255</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF95271B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Fighter Axe</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0784313753</YellowLight>
+                <BlueShadow>0.305882365</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF8F979D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Gado</Key>
+      <Value>
+        <Name>Gado</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0156862754</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.3137255</OriginalLightness>
+                <BaseColor>FF8CA3D2</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.168627456</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF8B5D2F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Reno</Key>
+      <Value>
+        <Name>Reno</Name>
+        <Recolors>
+          <Item>
+            <Key>Cleric Robes</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.7607843</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFCB7994</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.1882353</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFF7EF95</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.811</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFD0A878</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.92050004</YellowLight>
+                <BlueShadow>0.0615</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C878</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.111</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE87878</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Bishop Shawl</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.5921569</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD4B122</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Bishop Staff</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.137254909</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD8A824</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Eliza</Key>
+      <Value>
+        <Name>Eliza</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.09411765</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF5D586C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.380500019</YellowLight>
+                <BlueShadow>0.0510000028</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFCA9A32</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Brendan</Key>
+      <Value>
+        <Name>Brendan</Name>
+        <Recolors>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0627451</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC7A541</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.145098045</YellowLight>
+                <BlueShadow>0.117647059</BlueShadow>
+                <OriginalLightness>0.258823544</OriginalLightness>
+                <BaseColor>FF4B4137</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Melanie</Key>
+      <Value>
+        <Name>Melanie</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0784313753</BlueShadow>
+                <OriginalLightness>0.298039228</OriginalLightness>
+                <BaseColor>FF8095E0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.06666667</YellowLight>
+                <BlueShadow>0.101960786</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFBD77E9</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.07450981</YellowLight>
+                <BlueShadow>0.368627459</BlueShadow>
+                <OriginalLightness>0.329411775</OriginalLightness>
+                <BaseColor>FF94CEBF</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Zephyr</Key>
+      <Value>
+        <Name>Zephyr</Name>
+        <Recolors>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.09411765</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC6C1F1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0225</YellowLight>
+                <BlueShadow>0.17</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF719FDD</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.02745098</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF37A034</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Vaida</Key>
+      <Value>
+        <Name>Vaida</Name>
+        <Recolors>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.41568628</OriginalLightness>
+                <BaseColor>FF696765</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFD0A080</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.261</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC66FB5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5019608</OriginalLightness>
+                <BaseColor>FFD8C0A0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0627451</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA997AB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0235294122</YellowLight>
+                <BlueShadow>0.0784313753</BlueShadow>
+                <OriginalLightness>0.403921574</OriginalLightness>
+                <BaseColor>FF5CC4F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Saka</Key>
+      <Value>
+        <Name>Saka</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0470588244</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF478DAB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.145098045</YellowLight>
+                <BlueShadow>0.121568628</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF806A7C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.149019614</YellowLight>
+                <BlueShadow>0.0392156877</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF685746</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>White</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFD8E0D0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Mercenary Sword</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.3019608</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF9AB0B0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Elle</Key>
+      <Value>
+        <Name>Elle</Name>
+        <Recolors>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.396078438</OriginalLightness>
+                <BaseColor>FF978641</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0.6</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF59659F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.203921571</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.392156869</OriginalLightness>
+                <BaseColor>FFC088E0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.2</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFAB8365</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>William</Key>
+      <Value>
+        <Name>William</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.0431372561</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFAE894E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.5254902</YellowLight>
+                <BlueShadow>0.09411765</BlueShadow>
+                <OriginalLightness>0.305882365</OriginalLightness>
+                <BaseColor>FF584C38</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.206</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFD8B810</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF5D6A71</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Gold Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0270000026</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF8F808</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Belmont</Key>
+      <Value>
+        <Name>Belmont</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0235294122</YellowLight>
+                <BlueShadow>0.152941182</BlueShadow>
+                <OriginalLightness>0.4509804</OriginalLightness>
+                <BaseColor>FFE22828</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.5294118</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD99E07</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF385850</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.6392157</YellowLight>
+                <BlueShadow>0.152941182</BlueShadow>
+                <OriginalLightness>0.2901961</OriginalLightness>
+                <BaseColor>FF809A91</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Isaac</Key>
+      <Value>
+        <Name>Isaac</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.270588249</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD86850</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Colorize Metal</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.00450000027</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFD09858</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Gold Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0405000038</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF8078A0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.871</YellowLight>
+                <BlueShadow>0.075</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFCE9ACD</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Meredith</Key>
+      <Value>
+        <Name>Meredith</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.0431372561</YellowLight>
+                <BlueShadow>0.02745098</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF71AA6C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09411765</YellowLight>
+                <BlueShadow>0.831372559</BlueShadow>
+                <OriginalLightness>0.31764707</OriginalLightness>
+                <BaseColor>FFAECAB7</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09803922</YellowLight>
+                <BlueShadow>0.0431372561</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFCB3431</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE0B868</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Deacon</Key>
+      <Value>
+        <Name>Deacon</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.13333334</YellowLight>
+                <BlueShadow>0.215686277</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFF8E45C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.05882353</YellowLight>
+                <BlueShadow>0.211764708</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF2D4651</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lyre</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.03137255</BlueShadow>
+                <OriginalLightness>0.3529412</OriginalLightness>
+                <BaseColor>FFA481CF</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Minstrel Particles</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF50A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Skin</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.521568656</YellowLight>
+                <BlueShadow>0.0196078438</BlueShadow>
+                <OriginalLightness>0.3882353</OriginalLightness>
+                <BaseColor>FFAD793D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Mazda</Key>
+      <Value>
+        <Name>Mazda</Name>
+        <Recolors>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0627451</BlueShadow>
+                <OriginalLightness>0.08235294</OriginalLightness>
+                <BaseColor>FFC096B4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0431372561</BlueShadow>
+                <OriginalLightness>0.329411775</OriginalLightness>
+                <BaseColor>FFAE9EA4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Darin</Key>
+      <Value>
+        <Name>Darin</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.1764706</YellowLight>
+                <BlueShadow>0.184313729</BlueShadow>
+                <OriginalLightness>0.423529416</OriginalLightness>
+                <BaseColor>FF636A3C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cohort Axe</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.03137255</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE2DBD8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.329411775</BlueShadow>
+                <OriginalLightness>0.447058827</OriginalLightness>
+                <BaseColor>FF496B66</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Anoleis</Key>
+      <Value>
+        <Name>Anoleis</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.4</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFEBC731</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.160784319</YellowLight>
+                <BlueShadow>0.223529413</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF8275AD</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Sarathi</Key>
+      <Value>
+        <Name>Sarathi</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFCB8E28</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.06666667</YellowLight>
+                <BlueShadow>0.227450982</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF3E5047</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.02745098</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF7144B0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Beck</Key>
+      <Value>
+        <Name>Beck</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.05882353</YellowLight>
+                <BlueShadow>0.219607845</BlueShadow>
+                <OriginalLightness>0.356862754</OriginalLightness>
+                <BaseColor>FFCDCFD7</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.129411772</YellowLight>
+                <BlueShadow>0.113725491</BlueShadow>
+                <OriginalLightness>0.470588237</OriginalLightness>
+                <BaseColor>FFBCA4C2</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Boston</Key>
+      <Value>
+        <Name>Boston</Name>
+        <Recolors>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.156862751</YellowLight>
+                <BlueShadow>0.0431372561</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF887993</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09019608</YellowLight>
+                <BlueShadow>0.0392156877</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC6694A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Crane</Key>
+      <Value>
+        <Name>Crane</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.117647059</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFACA6B4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.07450981</YellowLight>
+                <BlueShadow>0.152941182</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDEC046</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFCE6932</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Gladiator</Key>
+      <Value>
+        <Name>Gladiator</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0156862754</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.2901961</OriginalLightness>
+                <BaseColor>FF34803B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA6B290</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.05490196</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFA2AAAA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames>
+                <Item>Nomad Hair</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF8A7652</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.243137255</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF949C9C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.315500021</YellowLight>
+                <BlueShadow>0.066</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF868E8E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0156862754</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF9FDF9D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Ilia</Key>
+      <Value>
+        <Name>Ilia</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.08235294</YellowLight>
+                <BlueShadow>0.403921574</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA6B5DC</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.152941182</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF9B6CD4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.380392164</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFDDE5E5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF405FD8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.219607845</OriginalLightness>
+                <BaseColor>FFE1E5E5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.149019614</YellowLight>
+                <BlueShadow>0.403921574</BlueShadow>
+                <OriginalLightness>0.31764707</OriginalLightness>
+                <BaseColor>FFBFBBE9</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFAE8FD9</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.2</YellowLight>
+                <BlueShadow>0.403921574</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE7F0F9</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Justice Chainmail</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.160784319</BlueShadow>
+                <OriginalLightness>0.329411775</OriginalLightness>
+                <BaseColor>FFAC82E2</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Sacae</Key>
+      <Value>
+        <Name>Sacae</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Valkyrie Mane</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Assassin Tertiary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.149019614</YellowLight>
+                <BlueShadow>0.09411765</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFB06838</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+                <Item>Rogue Main</Item>
+                <Item>Justice Main</Item>
+                <Item>Assassin Main</Item>
+                <Item>Ribbon</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.09411765</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0.282352954</OriginalLightness>
+                <BaseColor>FF9CA533</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.02745098</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFF5CC7B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames>
+                <Item>Nomad Hair</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.145098045</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF3BB557</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.003921569</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDED360</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.315500021</YellowLight>
+                <BlueShadow>0.066</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF985632</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.384313732</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.105882354</OriginalLightness>
+                <BaseColor>FFDF9321</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.149019614</YellowLight>
+                <BlueShadow>0.09411765</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE2C09A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.180392161</YellowLight>
+                <BlueShadow>0.149019614</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF88D050</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Template</Key>
+      <Value>
+        <Name>Template</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.137254909</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF40A847</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.09019608</YellowLight>
+                <BlueShadow>0.09411765</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBD3F33</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.196078435</YellowLight>
+                <BlueShadow>0.03529412</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFA8ACB4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB93DCF</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.003921569</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDED360</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.137254909</YellowLight>
+                <BlueShadow>0.06666667</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFAEE7AB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Western</Key>
+      <Value>
+        <Name>Western</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.160784319</YellowLight>
+                <BlueShadow>0.3137255</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDC2A20</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+                <Item>Colorize Metal</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.454901963</YellowLight>
+                <BlueShadow>0.152941182</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF775A57</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.09803922</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFD1DBDB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFA47738</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.20784314</OriginalLightness>
+                <BaseColor>FFC5CBCB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.4745098</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA2271C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.282352954</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF77625D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF9C5B5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Bern</Key>
+      <Value>
+        <Name>Bern</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Nomad Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Justice Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.08235294</BlueShadow>
+                <OriginalLightness>0.305882365</OriginalLightness>
+                <BaseColor>FF903DD3</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFF1B04F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>Assassin Tertiary</Item>
+                <Item>Draco Secondary</Item>
+                <Item>SageF Trim</Item>
+                <Item>Justice Chainmail</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFB2BABA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Colorize Metal</Item>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Nomad Clothes</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.05490196</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFEABD22</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.160784319</YellowLight>
+                <BlueShadow>0.0196078438</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE9B87D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.826</YellowLight>
+                <BlueShadow>0.1865</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFB860C0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.315500021</YellowLight>
+                <BlueShadow>0.0600000024</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF98740A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.372549027</YellowLight>
+                <BlueShadow>0.156862751</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF6D85E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC0B8B0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Dragon Fire</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.7529412</YellowLight>
+                <BlueShadow>0.08235294</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFB76FF1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.596078455</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0.356862754</OriginalLightness>
+                <BaseColor>FFEABD22</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE4ACF2</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.305882365</YellowLight>
+                <BlueShadow>0.7176471</BlueShadow>
+                <OriginalLightness>0.196078435</OriginalLightness>
+                <BaseColor>FFEBDEFA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Etruria</Key>
+      <Value>
+        <Name>Etruria</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Assassin Main</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.1882353</YellowLight>
+                <BlueShadow>0.0117647061</BlueShadow>
+                <OriginalLightness>0.08627451</OriginalLightness>
+                <BaseColor>FF5D5C59</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Draco</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFEABD22</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Justice Chainmail</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+                <Item>Assassin Tertiary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.0196078438</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFC9D3D3</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.7647059</YellowLight>
+                <BlueShadow>0.0509803928</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFECD834</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.00450000027</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF4C730</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.826</YellowLight>
+                <BlueShadow>0.1865</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF808068</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.4509804</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF726A60</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.596078455</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0.356862754</OriginalLightness>
+                <BaseColor>FFEABD22</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cleric Robes</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.298039228</YellowLight>
+                <BlueShadow>0.09019608</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF8A781C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Main</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.423529416</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC8A920</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD2C7A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Bishop Shawl</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.298039228</YellowLight>
+                <BlueShadow>0.09019608</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDBCE3D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Ostia</Key>
+      <Value>
+        <Name>Ostia</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Clothes</Item>
+                <Item>Armor</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0627451</YellowLight>
+                <BlueShadow>0.0431372561</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF3960E1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.2784314</YellowLight>
+                <BlueShadow>0.396078438</BlueShadow>
+                <OriginalLightness>0.360784322</OriginalLightness>
+                <BaseColor>FFC1C4E1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF6388E9</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Nomad Clothes</Item>
+                <Item>Ribbon</Item>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0.3137255</OriginalLightness>
+                <BaseColor>FFECEDEB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Bishop Staff</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.117647059</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FF5EB5E6</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.282352954</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFAEB793</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Dragon Fire</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.7529412</YellowLight>
+                <BlueShadow>0.0431372561</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF9EB3FA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0627451</YellowLight>
+                <BlueShadow>0.0431372561</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA6C7F6</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.372549027</YellowLight>
+                <BlueShadow>0.156862751</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF6D85E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Laus</Key>
+      <Value>
+        <Name>Laus</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Clothes</Item>
+                <Item>Armor</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0.07450981</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD26E8F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFAD9547</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Nomad Clothes</Item>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Draco Secondary</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.152941182</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD48A40</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Ribbon</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.380392164</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FF5EB5E6</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.694117665</YellowLight>
+                <BlueShadow>0.101960786</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFEECB9A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0.07450981</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFECB8C2</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.372549027</YellowLight>
+                <BlueShadow>0.156862751</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF6D85E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Thria</Key>
+      <Value>
+        <Name>Thria</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Clothes</Item>
+                <Item>Armor</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.3137255</OriginalLightness>
+                <BaseColor>FF26839A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.2784314</YellowLight>
+                <BlueShadow>0.396078438</BlueShadow>
+                <OriginalLightness>0.360784322</OriginalLightness>
+                <BaseColor>FFC1D6E1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF827BDD</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Nomad Clothes</Item>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0.3137255</OriginalLightness>
+                <BaseColor>FFECEDEB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Ribbon</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.380392164</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FF5EB5E6</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.282352954</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFAEB793</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.07450981</BlueShadow>
+                <OriginalLightness>0.3137255</OriginalLightness>
+                <BaseColor>FF90EAEA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.372549027</YellowLight>
+                <BlueShadow>0.156862751</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF6D85E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Tania</Key>
+      <Value>
+        <Name>Tania</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Clothes</Item>
+                <Item>Armor</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.219607845</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0.368627459</OriginalLightness>
+                <BaseColor>FFEF8E1F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.2784314</YellowLight>
+                <BlueShadow>0.396078438</BlueShadow>
+                <OriginalLightness>0.360784322</OriginalLightness>
+                <BaseColor>FFE1CCC1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.109803922</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFDFC845</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Nomad Clothes</Item>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0784313753</YellowLight>
+                <BlueShadow>0.239215687</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF50A3B4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Ribbon</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.380392164</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FF5EB5E6</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.627451</YellowLight>
+                <BlueShadow>0.3529412</BlueShadow>
+                <OriginalLightness>0.321568638</OriginalLightness>
+                <BaseColor>FFCDE5EB</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.03137255</YellowLight>
+                <BlueShadow>0.07450981</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFECB8C2</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.372549027</YellowLight>
+                <BlueShadow>0.156862751</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF6D85E</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Bandit</Key>
+      <Value>
+        <Name>Bandit</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.145098045</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF846450</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.09411765</YellowLight>
+                <BlueShadow>0.03137255</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFB38045</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.2</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFA2AAAA</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF8D784F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.00450000027</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFF4C730</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.315500021</YellowLight>
+                <BlueShadow>0.0600000024</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFB88742</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.145098045</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC3AA91</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Rebel</Key>
+      <Value>
+        <Name>Rebel</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0117647061</YellowLight>
+                <BlueShadow>0.0117647061</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA9544D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.156862751</YellowLight>
+                <BlueShadow>0.0392156877</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFC5974D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.09803922</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FF86ABC0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFBB3A2D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.6039216</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFF4C730</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.0117647061</YellowLight>
+                <BlueShadow>0.0117647061</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD5AB9D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Inmate</Key>
+      <Value>
+        <Name>Inmate</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.1882353</YellowLight>
+                <BlueShadow>0.0117647061</BlueShadow>
+                <OriginalLightness>0.08627451</OriginalLightness>
+                <BaseColor>FF5D5C59</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.121568628</YellowLight>
+                <BlueShadow>0.0392156877</BlueShadow>
+                <OriginalLightness>0.384313732</OriginalLightness>
+                <BaseColor>FFBC6032</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+                <Item>Rogue Main</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.101960786</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFD38C5B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFA78849</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.003921569</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDED360</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.4509804</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF726A60</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.607843161</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFAB4D2B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFCBC4B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cleric Robes</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.298039228</YellowLight>
+                <BlueShadow>0.09019608</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF8A781C</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Member</Key>
+      <Value>
+        <Name>Member</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.129411772</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFA17B77</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+                <Item>Ribbon</Item>
+                <Item>Lieutenant Trim</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.121568628</YellowLight>
+                <BlueShadow>0.0784313753</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD88034</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.117647059</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFDBD44D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.203921571</YellowLight>
+                <BlueShadow>0.08627451</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFE1CB4F</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.003921569</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDED360</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Rogue Leather</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.3137255</YellowLight>
+                <BlueShadow>0.0627451</BlueShadow>
+                <OriginalLightness>0.247058824</OriginalLightness>
+                <BaseColor>FFD98549</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Archer Quiver</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.121568628</YellowLight>
+                <BlueShadow>0.0784313753</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD88034</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.129411772</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFDAC6C0</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Killer</Key>
+      <Value>
+        <Name>Killer</Name>
+        <Recolors>
+          <Item>
+            <Key>Main</Key>
+            <Value>
+              <OtherNames>
+                <Item>Armor</Item>
+                <Item>Clothes</Item>
+                <Item>Assassin Main</Item>
+                <Item>Cleric Robes</Item>
+                <Item>Justice Main</Item>
+                <Item>Nomad Main</Item>
+                <Item>Rogue Main</Item>
+                <Item>Valkyrie Mane</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.08235294</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFAD8143</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Secondary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Paladin Shield</Item>
+                <Item>General Flaps</Item>
+                <Item>Nomad Clothes</Item>
+                <Item>Bishop Staff</Item>
+                <Item>Draco</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.05490196</YellowLight>
+                <BlueShadow>0.443137258</BlueShadow>
+                <OriginalLightness>0.113725491</OriginalLightness>
+                <BaseColor>FFCCCFE4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Tertiary</Key>
+            <Value>
+              <OtherNames>
+                <Item>Assassin Tertiary</Item>
+                <Item>Justice Chainmail</Item>
+                <Item>Ribbon</Item>
+                <Item>Scholar Pages</Item>
+                <Item>SageF Trim</Item>
+                <Item>Draco Secondary</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.117647059</BlueShadow>
+                <OriginalLightness>0.2509804</OriginalLightness>
+                <BaseColor>FFDBD54D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FF99483D</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Warlock Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.003921569</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFD6C93A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Lieutenant Trim</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0.623529434</YellowLight>
+                <BlueShadow>0.184313729</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FF808068</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Draco Wing</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0</OriginalLightness>
+                <BaseColor>FFB8A8F8</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Pegasus</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.430500031</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFC9CCF5</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Cataphract Shield</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FF7878A4</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Corsair Shirt</Key>
+            <Value>
+              <OtherNames>
+                <Item>Bishop Shawl</Item>
+              </OtherNames>
+              <Parameters>
+                <YellowLight>0.08235294</YellowLight>
+                <BlueShadow>0.05882353</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE2CC9A</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Diviner Armor</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0156862754</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFBDB9B1</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Hair</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.0470588244</BlueShadow>
+                <OriginalLightness>0.498039216</OriginalLightness>
+                <BaseColor>FFE18E3B</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+          <Item>
+            <Key>Nomad Horse</Key>
+            <Value>
+              <OtherNames />
+              <Parameters>
+                <YellowLight>0</YellowLight>
+                <BlueShadow>0.009000001</BlueShadow>
+                <OriginalLightness>0.5</OriginalLightness>
+                <BaseColor>FFE8C088</BaseColor>
+                <ReducedDepth>true</ReducedDepth>
+              </Parameters>
+            </Value>
+          </Item>
+        </Recolors>
+      </Value>
+    </Item>
+  </Asset>
+</XnaContent>
