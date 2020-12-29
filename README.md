@@ -5,7 +5,7 @@ A content pack for the SRPG game engine [Tactile](http://www.bwdyeti.com/tactile
 ## Setup & Usage
 
 1. Clone the repo with ```git clone --recursive https://gitlab.com/FEXNA/FEXNA-Content.git```, or after downloading run ```git submodule update --init --recursive``` to download the [FEXNA-Text](https://gitlab.com/FEXNA/FEXNA-Text) submodule.
-2. Archive the contents of the repo into a zip file, and place that zip file into the srccontent/ folder of the Tactile Core Editor.
+2. Archive the contents of the repo into a zip file, and place that zip file into the `srccontent/` folder of the Tactile Core Editor.
 
 ![archive screencap](https://i.imgur.com/yCe26ve.png)
 
