@@ -236,6 +236,54 @@
             <Value />
           </Item>
           <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Add new PCs to battalion</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>1</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>3</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>6</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>8</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>101</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>10</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>16</Item>
+            </Value>
+          </Item>
+          <Item>
             <Key>211</Key>
             <Value>
               <Item>--------------------</Item>

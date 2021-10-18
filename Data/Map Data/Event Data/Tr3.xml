@@ -1887,6 +1887,12 @@
             </Value>
           </Item>
           <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>86</Item>
+            </Value>
+          </Item>
+          <Item>
             <Key>21</Key>
             <Value>
               <Item>actor</Item>
@@ -1912,6 +1918,12 @@
             </Value>
           </Item>
           <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>87</Item>
+            </Value>
+          </Item>
+          <Item>
             <Key>21</Key>
             <Value>
               <Item>actor</Item>
@@ -1934,6 +1946,12 @@
             <Key>3</Key>
             <Value>
               <Item>12</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>88</Item>
             </Value>
           </Item>
           <Item>
@@ -4489,6 +4507,18 @@
             </Value>
           </Item>
           <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>78</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Cleanup other talk events</Item>
+            </Value>
+          </Item>
+          <Item>
             <Key>3</Key>
             <Value>
               <Item>15</Item>
@@ -4582,6 +4612,18 @@
             </Value>
           </Item>
           <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>78</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Cleanup other talk events</Item>
+            </Value>
+          </Item>
+          <Item>
             <Key>3</Key>
             <Value>
               <Item>15</Item>
@@ -4672,6 +4714,18 @@
             <Value>
               <Item>Belmont</Item>
               <Item>PlayerId</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>30</Key>
+            <Value>
+              <Item>78</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Cleanup other talk events</Item>
             </Value>
           </Item>
           <Item>
