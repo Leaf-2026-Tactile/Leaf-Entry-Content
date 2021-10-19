@@ -1271,9 +1271,9 @@ dare you face me in a fair fight?
       <Value>
         <Id>94</Id>
         <Name>Disruption</Name>
-        <Description>Mastery over the forces of 
-magic and those who command it.
-(Atk +5 vs Magic except at WTD)</Description>
+        <Description>An immense force of spirit
+disrupts wards and counterspells.
+(Atk +5 vs Magic at 1 range)</Description>
         <Abstract>TOMEBREAK</Abstract>
         <Image_Name>Class</Image_Name>
         <Image_Index>8</Image_Index>
