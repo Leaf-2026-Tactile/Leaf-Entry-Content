@@ -1095,8 +1095,8 @@
         <Name>BrigandM</Name>
         <Emotions>2</Emotions>
         <Pitch>52</Pitch>
-        <EyesOffset>31 19</EyesOffset>
-        <MouthOffset>31 35</MouthOffset>
+        <EyesOffset>30 17</EyesOffset>
+        <MouthOffset>30 33</MouthOffset>
         <StatusOffset>13 0</StatusOffset>
         <StatusFrame>0</StatusFrame>
         <PlacementOffset>0</PlacementOffset>
