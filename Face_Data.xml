@@ -34,38 +34,6 @@
       </Value>
     </Item>
     <Item>
-      <Key>ArcherF</Key>
-      <Value>
-        <Name>ArcherF</Name>
-        <Emotions>1</Emotions>
-        <Pitch>150</Pitch>
-        <EyesOffset>25 36</EyesOffset>
-        <MouthOffset>25 52</MouthOffset>
-        <StatusOffset>7 15</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>ArcherM</Key>
-      <Value>
-        <Name>ArcherM</Name>
-        <Emotions>2</Emotions>
-        <Pitch>71</Pitch>
-        <EyesOffset>30 46</EyesOffset>
-        <MouthOffset>30 62</MouthOffset>
-        <StatusOffset>10 21</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
       <Key>Arena</Key>
       <Value>
         <Name>Arena</Name>
@@ -194,22 +162,6 @@
       </Value>
     </Item>
     <Item>
-      <Key>BrigandM</Key>
-      <Value>
-        <Name>BrigandM</Name>
-        <Emotions>2</Emotions>
-        <Pitch>52</Pitch>
-        <EyesOffset>31 19</EyesOffset>
-        <MouthOffset>31 35</MouthOffset>
-        <StatusOffset>13 0</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
       <Key>Celeste</Key>
       <Value>
         <Name>Celeste</Name>
@@ -234,22 +186,6 @@
         <EyesOffset>30 21</EyesOffset>
         <MouthOffset>30 37</MouthOffset>
         <StatusOffset>10 2</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>CohortM</Key>
-      <Value>
-        <Name>CohortM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>56</Pitch>
-        <EyesOffset>27 27</EyesOffset>
-        <MouthOffset>27 43</MouthOffset>
-        <StatusOffset>12 5</StatusOffset>
         <StatusFrame>0</StatusFrame>
         <PlacementOffset>0</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
@@ -332,38 +268,6 @@
         <StatusOffset>12 2</StatusOffset>
         <StatusFrame>0</StatusFrame>
         <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>DivinerM</Key>
-      <Value>
-        <Name>DivinerM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>66</Pitch>
-        <EyesOffset>30 26</EyesOffset>
-        <MouthOffset>30 42</MouthOffset>
-        <StatusOffset>11 1</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>DracoknightM</Key>
-      <Value>
-        <Name>DracoknightM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>92</Pitch>
-        <EyesOffset>36 42</EyesOffset>
-        <MouthOffset>36 58</MouthOffset>
-        <StatusOffset>25 18</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>-3</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
         <Asymmetrical>false</Asymmetrical>
         <ClassCard>false</ClassCard>
@@ -466,22 +370,6 @@
       </Value>
     </Item>
     <Item>
-      <Key>FighterM</Key>
-      <Value>
-        <Name>FighterM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>55</Pitch>
-        <EyesOffset>28 27</EyesOffset>
-        <MouthOffset>28 43</MouthOffset>
-        <StatusOffset>7 0</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
       <Key>Gado</Key>
       <Value>
         <Name>Gado</Name>
@@ -491,22 +379,6 @@
         <MouthOffset>29 39</MouthOffset>
         <StatusOffset>12 1</StatusOffset>
         <StatusFrame>1</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>GendarmeM</Key>
-      <Value>
-        <Name>GendarmeM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>68</Pitch>
-        <EyesOffset>38 22</EyesOffset>
-        <MouthOffset>38 38</MouthOffset>
-        <StatusOffset>14 1</StatusOffset>
-        <StatusFrame>0</StatusFrame>
         <PlacementOffset>0</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
         <Asymmetrical>false</Asymmetrical>
@@ -642,22 +514,6 @@
       </Value>
     </Item>
     <Item>
-      <Key>LieutenantM</Key>
-      <Value>
-        <Name>LieutenantM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>49</Pitch>
-        <EyesOffset>46 20</EyesOffset>
-        <MouthOffset>46 36</MouthOffset>
-        <StatusOffset>26 9</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
       <Key>Madelyn</Key>
       <Value>
         <Name>Madelyn</Name>
@@ -666,54 +522,6 @@
         <EyesOffset>24 24</EyesOffset>
         <MouthOffset>24 40</MouthOffset>
         <StatusOffset>8 0</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>Mage KnightF</Key>
-      <Value>
-        <Name>Mage KnightF</Name>
-        <Emotions>2</Emotions>
-        <Pitch>140</Pitch>
-        <EyesOffset>40 24</EyesOffset>
-        <MouthOffset>40 40</MouthOffset>
-        <StatusOffset>23 1</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>Mage KnightM</Key>
-      <Value>
-        <Name>Mage KnightM</Name>
-        <Emotions>2</Emotions>
-        <Pitch>81</Pitch>
-        <EyesOffset>40 34</EyesOffset>
-        <MouthOffset>40 50</MouthOffset>
-        <StatusOffset>17 10</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>MageM</Key>
-      <Value>
-        <Name>MageM</Name>
-        <Emotions>2</Emotions>
-        <Pitch>81</Pitch>
-        <EyesOffset>40 34</EyesOffset>
-        <MouthOffset>40 50</MouthOffset>
-        <StatusOffset>17 10</StatusOffset>
         <StatusFrame>0</StatusFrame>
         <PlacementOffset>0</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
@@ -834,22 +642,6 @@
       </Value>
     </Item>
     <Item>
-      <Key>MercenaryM</Key>
-      <Value>
-        <Name>MercenaryM</Name>
-        <Emotions>2</Emotions>
-        <Pitch>58</Pitch>
-        <EyesOffset>25 29</EyesOffset>
-        <MouthOffset>25 45</MouthOffset>
-        <StatusOffset>10 6</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
       <Key>Meredith</Key>
       <Value>
         <Name>Meredith</Name>
@@ -859,70 +651,6 @@
         <MouthOffset>25 37</MouthOffset>
         <StatusOffset>12 0</StatusOffset>
         <StatusFrame>1</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>MonkM</Key>
-      <Value>
-        <Name>MonkM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>84</Pitch>
-        <EyesOffset>39 31</EyesOffset>
-        <MouthOffset>39 47</MouthOffset>
-        <StatusOffset>14 11</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>MyrmidonM</Key>
-      <Value>
-        <Name>MyrmidonM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>87</Pitch>
-        <EyesOffset>30 35</EyesOffset>
-        <MouthOffset>30 51</MouthOffset>
-        <StatusOffset>10 11</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>Pegasus KnightF</Key>
-      <Value>
-        <Name>Pegasus KnightF</Name>
-        <Emotions>1</Emotions>
-        <Pitch>130</Pitch>
-        <EyesOffset>29 20</EyesOffset>
-        <MouthOffset>29 36</MouthOffset>
-        <StatusOffset>8 0</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>PirateM</Key>
-      <Value>
-        <Name>PirateM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>62</Pitch>
-        <EyesOffset>25 28</EyesOffset>
-        <MouthOffset>25 44</MouthOffset>
-        <StatusOffset>18 3</StatusOffset>
-        <StatusFrame>0</StatusFrame>
         <PlacementOffset>0</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
         <Asymmetrical>false</Asymmetrical>
@@ -1026,70 +754,6 @@
       </Value>
     </Item>
     <Item>
-      <Key>SoldierM</Key>
-      <Value>
-        <Name>SoldierM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>68</Pitch>
-        <EyesOffset>33 21</EyesOffset>
-        <MouthOffset>33 37</MouthOffset>
-        <StatusOffset>12 0</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>SorcererF</Key>
-      <Value>
-        <Name>SorcererF</Name>
-        <Emotions>1</Emotions>
-        <Pitch>109</Pitch>
-        <EyesOffset>35 36</EyesOffset>
-        <MouthOffset>35 52</MouthOffset>
-        <StatusOffset>18 10</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>SorcererM</Key>
-      <Value>
-        <Name>SorcererM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>63</Pitch>
-        <EyesOffset>40 30</EyesOffset>
-        <MouthOffset>40 46</MouthOffset>
-        <StatusOffset>14 7</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>ThiefM</Key>
-      <Value>
-        <Name>ThiefM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>92</Pitch>
-        <EyesOffset>41 17</EyesOffset>
-        <MouthOffset>41 33</MouthOffset>
-        <StatusOffset>14 0</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
       <Key>Toni</Key>
       <Value>
         <Name>Toni</Name>
@@ -1118,22 +782,6 @@
         <PlacementOffset>2</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
         <Asymmetrical>true</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>TroubadourF</Key>
-      <Value>
-        <Name>TroubadourF</Name>
-        <Emotions>2</Emotions>
-        <Pitch>140</Pitch>
-        <EyesOffset>40 24</EyesOffset>
-        <MouthOffset>40 40</MouthOffset>
-        <StatusOffset>23 1</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
         <ClassCard>false</ClassCard>
       </Value>
     </Item>
@@ -1180,38 +828,6 @@
         <StatusOffset>19 0</StatusOffset>
         <StatusFrame>0</StatusFrame>
         <PlacementOffset>10</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>VanguardF</Key>
-      <Value>
-        <Name>VanguardF</Name>
-        <Emotions>1</Emotions>
-        <Pitch>124</Pitch>
-        <EyesOffset>37 20</EyesOffset>
-        <MouthOffset>37 36</MouthOffset>
-        <StatusOffset>14 0</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
-        <ForceEyesClosed>false</ForceEyesClosed>
-        <Asymmetrical>false</Asymmetrical>
-        <ClassCard>false</ClassCard>
-      </Value>
-    </Item>
-    <Item>
-      <Key>VanguardM</Key>
-      <Value>
-        <Name>VanguardM</Name>
-        <Emotions>1</Emotions>
-        <Pitch>68</Pitch>
-        <EyesOffset>38 22</EyesOffset>
-        <MouthOffset>38 38</MouthOffset>
-        <StatusOffset>14 1</StatusOffset>
-        <StatusFrame>0</StatusFrame>
-        <PlacementOffset>0</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
         <Asymmetrical>false</Asymmetrical>
         <ClassCard>false</ClassCard>
@@ -1435,6 +1051,390 @@
         <MouthOffset>27 39</MouthOffset>
         <StatusOffset>11 2</StatusOffset>
         <StatusFrame>1</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>ArcherF</Key>
+      <Value>
+        <Name>ArcherF</Name>
+        <Emotions>1</Emotions>
+        <Pitch>150</Pitch>
+        <EyesOffset>25 36</EyesOffset>
+        <MouthOffset>25 52</MouthOffset>
+        <StatusOffset>7 15</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>ArcherM</Key>
+      <Value>
+        <Name>ArcherM</Name>
+        <Emotions>2</Emotions>
+        <Pitch>71</Pitch>
+        <EyesOffset>30 46</EyesOffset>
+        <MouthOffset>30 62</MouthOffset>
+        <StatusOffset>10 21</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>BrigandM</Key>
+      <Value>
+        <Name>BrigandM</Name>
+        <Emotions>2</Emotions>
+        <Pitch>52</Pitch>
+        <EyesOffset>31 19</EyesOffset>
+        <MouthOffset>31 35</MouthOffset>
+        <StatusOffset>13 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>CohortM</Key>
+      <Value>
+        <Name>CohortM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>56</Pitch>
+        <EyesOffset>27 27</EyesOffset>
+        <MouthOffset>27 43</MouthOffset>
+        <StatusOffset>12 5</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>DivinerM</Key>
+      <Value>
+        <Name>DivinerM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>66</Pitch>
+        <EyesOffset>30 26</EyesOffset>
+        <MouthOffset>30 42</MouthOffset>
+        <StatusOffset>11 1</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>DracoknightM</Key>
+      <Value>
+        <Name>DracoknightM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>92</Pitch>
+        <EyesOffset>36 42</EyesOffset>
+        <MouthOffset>36 58</MouthOffset>
+        <StatusOffset>25 18</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>-3</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>FighterM</Key>
+      <Value>
+        <Name>FighterM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>55</Pitch>
+        <EyesOffset>28 27</EyesOffset>
+        <MouthOffset>28 43</MouthOffset>
+        <StatusOffset>7 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>GendarmeM</Key>
+      <Value>
+        <Name>GendarmeM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>68</Pitch>
+        <EyesOffset>38 22</EyesOffset>
+        <MouthOffset>38 38</MouthOffset>
+        <StatusOffset>14 1</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>LieutenantM</Key>
+      <Value>
+        <Name>LieutenantM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>49</Pitch>
+        <EyesOffset>46 20</EyesOffset>
+        <MouthOffset>46 36</MouthOffset>
+        <StatusOffset>26 9</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Mage KnightF</Key>
+      <Value>
+        <Name>Mage KnightF</Name>
+        <Emotions>2</Emotions>
+        <Pitch>140</Pitch>
+        <EyesOffset>40 24</EyesOffset>
+        <MouthOffset>40 40</MouthOffset>
+        <StatusOffset>23 1</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Mage KnightM</Key>
+      <Value>
+        <Name>Mage KnightM</Name>
+        <Emotions>2</Emotions>
+        <Pitch>81</Pitch>
+        <EyesOffset>40 34</EyesOffset>
+        <MouthOffset>40 50</MouthOffset>
+        <StatusOffset>17 10</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>MageM</Key>
+      <Value>
+        <Name>MageM</Name>
+        <Emotions>2</Emotions>
+        <Pitch>81</Pitch>
+        <EyesOffset>40 34</EyesOffset>
+        <MouthOffset>40 50</MouthOffset>
+        <StatusOffset>17 10</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>MercenaryM</Key>
+      <Value>
+        <Name>MercenaryM</Name>
+        <Emotions>2</Emotions>
+        <Pitch>58</Pitch>
+        <EyesOffset>25 29</EyesOffset>
+        <MouthOffset>25 45</MouthOffset>
+        <StatusOffset>10 6</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>MonkM</Key>
+      <Value>
+        <Name>MonkM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>84</Pitch>
+        <EyesOffset>39 31</EyesOffset>
+        <MouthOffset>39 47</MouthOffset>
+        <StatusOffset>14 11</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>MyrmidonM</Key>
+      <Value>
+        <Name>MyrmidonM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>87</Pitch>
+        <EyesOffset>30 35</EyesOffset>
+        <MouthOffset>30 51</MouthOffset>
+        <StatusOffset>10 11</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>Pegasus KnightF</Key>
+      <Value>
+        <Name>Pegasus KnightF</Name>
+        <Emotions>1</Emotions>
+        <Pitch>130</Pitch>
+        <EyesOffset>29 20</EyesOffset>
+        <MouthOffset>29 36</MouthOffset>
+        <StatusOffset>8 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>PirateM</Key>
+      <Value>
+        <Name>PirateM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>62</Pitch>
+        <EyesOffset>25 28</EyesOffset>
+        <MouthOffset>25 44</MouthOffset>
+        <StatusOffset>18 3</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>SoldierM</Key>
+      <Value>
+        <Name>SoldierM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>68</Pitch>
+        <EyesOffset>33 21</EyesOffset>
+        <MouthOffset>33 37</MouthOffset>
+        <StatusOffset>12 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>SorcererF</Key>
+      <Value>
+        <Name>SorcererF</Name>
+        <Emotions>1</Emotions>
+        <Pitch>109</Pitch>
+        <EyesOffset>35 36</EyesOffset>
+        <MouthOffset>35 52</MouthOffset>
+        <StatusOffset>18 10</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>SorcererM</Key>
+      <Value>
+        <Name>SorcererM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>63</Pitch>
+        <EyesOffset>40 30</EyesOffset>
+        <MouthOffset>40 46</MouthOffset>
+        <StatusOffset>14 7</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>ThiefM</Key>
+      <Value>
+        <Name>ThiefM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>92</Pitch>
+        <EyesOffset>41 17</EyesOffset>
+        <MouthOffset>41 33</MouthOffset>
+        <StatusOffset>14 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>TroubadourF</Key>
+      <Value>
+        <Name>TroubadourF</Name>
+        <Emotions>2</Emotions>
+        <Pitch>140</Pitch>
+        <EyesOffset>40 24</EyesOffset>
+        <MouthOffset>40 40</MouthOffset>
+        <StatusOffset>23 1</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>VanguardF</Key>
+      <Value>
+        <Name>VanguardF</Name>
+        <Emotions>1</Emotions>
+        <Pitch>124</Pitch>
+        <EyesOffset>37 20</EyesOffset>
+        <MouthOffset>37 36</MouthOffset>
+        <StatusOffset>14 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
+      <Key>VanguardM</Key>
+      <Value>
+        <Name>VanguardM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>68</Pitch>
+        <EyesOffset>38 22</EyesOffset>
+        <MouthOffset>38 38</MouthOffset>
+        <StatusOffset>14 1</StatusOffset>
+        <StatusFrame>0</StatusFrame>
         <PlacementOffset>0</PlacementOffset>
         <ForceEyesClosed>false</ForceEyesClosed>
         <Asymmetrical>false</Asymmetrical>
