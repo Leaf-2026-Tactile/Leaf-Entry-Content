@@ -1122,6 +1122,22 @@
       </Value>
     </Item>
     <Item>
+      <Key>CorsairM</Key>
+      <Value>
+        <Name>CorsairM</Name>
+        <Emotions>2</Emotions>
+        <Pitch>52</Pitch>
+        <EyesOffset>30 17</EyesOffset>
+        <MouthOffset>30 33</MouthOffset>
+        <StatusOffset>13 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
       <Key>DivinerM</Key>
       <Value>
         <Name>DivinerM</Name>
