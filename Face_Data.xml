@@ -1474,6 +1474,22 @@
       </Value>
     </Item>
     <Item>
+      <Key>WitchF</Key>
+      <Value>
+        <Name>WitchF</Name>
+        <Emotions>1</Emotions>
+        <Pitch>127</Pitch>
+        <EyesOffset>35 28</EyesOffset>
+        <MouthOffset>35 44</MouthOffset>
+        <StatusOffset>8 0</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
       <Key>ZweihanderM</Key>
       <Value>
         <Name>ZweihanderM</Name>
