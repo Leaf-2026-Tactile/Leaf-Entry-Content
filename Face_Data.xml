@@ -1346,6 +1346,22 @@
       </Value>
     </Item>
     <Item>
+      <Key>ShamanM</Key>
+      <Value>
+        <Name>ShamanM</Name>
+        <Emotions>1</Emotions>
+        <Pitch>65</Pitch>
+        <EyesOffset>32 23</EyesOffset>
+        <MouthOffset>32 39</MouthOffset>
+        <StatusOffset>10 1</StatusOffset>
+        <StatusFrame>0</StatusFrame>
+        <PlacementOffset>0</PlacementOffset>
+        <ForceEyesClosed>false</ForceEyesClosed>
+        <Asymmetrical>false</Asymmetrical>
+        <ClassCard>false</ClassCard>
+      </Value>
+    </Item>
+    <Item>
       <Key>SoldierM</Key>
       <Value>
         <Name>SoldierM</Name>
