@@ -261,6 +261,20 @@
           <Item>
             <Key>102</Key>
             <Value>
+              <Item>--- Dialogue Prompt Result</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>112</Key>
+            <Value>
+              <Item>11</Item>
+              <Item>Set</Item>
+              <Item>0</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
               <Item>Alpha/Tone</Item>
             </Value>
           </Item>
@@ -3936,7 +3950,7 @@
           <Item>
             <Key>102</Key>
             <Value>
-              <Item>Eliza</Item>
+              <Item>No prompt needed for Melanie</Item>
             </Value>
           </Item>
           <Item>
@@ -3945,51 +3959,13 @@
               <Item>Actor at Loc</Item>
               <Item>3</Item>
               <Item>17</Item>
-              <Item>41</Item>
-            </Value>
-          </Item>
-          <Item>
-            <Key>1</Key>
-            <Value>
-              <Item>Chapter</Item>
-              <Item>Tr3SwitchEliza</Item>
-            </Value>
-          </Item>
-          <Item>
-            <Key>102</Key>
-            <Value>
-              <Item>Wallace</Item>
-            </Value>
-          </Item>
-          <Item>
-            <Key>205</Key>
-            <Value>
-              <Item>Actor at Loc</Item>
-              <Item>3</Item>
-              <Item>17</Item>
-              <Item>15</Item>
-            </Value>
-          </Item>
-          <Item>
-            <Key>1</Key>
-            <Value>
-              <Item>Chapter</Item>
-              <Item>Tr3SwitchWallace</Item>
+              <Item>43</Item>
             </Value>
           </Item>
           <Item>
             <Key>102</Key>
             <Value>
               <Item>Melanie</Item>
-            </Value>
-          </Item>
-          <Item>
-            <Key>205</Key>
-            <Value>
-              <Item>Actor at Loc</Item>
-              <Item>3</Item>
-              <Item>17</Item>
-              <Item>43</Item>
             </Value>
           </Item>
           <Item>
@@ -4000,9 +3976,15 @@
             </Value>
           </Item>
           <Item>
-            <Key>102</Key>
+            <Key>2</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>112</Key>
             <Value>
-              <Item>Other</Item>
+              <Item>11</Item>
+              <Item>Set</Item>
+              <Item>1</Item>
             </Value>
           </Item>
           <Item>
@@ -4010,18 +3992,20 @@
             <Value />
           </Item>
           <Item>
-            <Key>1</Key>
+            <Key>102</Key>
             <Value>
-              <Item>Chapter</Item>
-              <Item>Tr3SwitchOther</Item>
+              <Item>Other</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>252</Key>
+            <Value>
+              <Item>Boss Door Prompt</Item>
+              <Item>true</Item>
             </Value>
           </Item>
           <Item>
             <Key>204</Key>
-            <Value />
-          </Item>
-          <Item>
-            <Key>2</Key>
             <Value />
           </Item>
           <Item>
@@ -4034,6 +4018,27 @@
             <Key>3</Key>
             <Value>
               <Item>8</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>If switch was triggered</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>201</Key>
+            <Value>
+              <Item>Operator</Item>
+              <Item>Variable11</Item>
+              <Item>==</Item>
+              <Item>1</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Move map to the secret door</Item>
             </Value>
           </Item>
           <Item>
@@ -4151,6 +4156,272 @@
           </Item>
           <Item>
             <Key>204</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>204</Key>
+            <Value />
+          </Item>
+        </data>
+      </Item>
+      <Item>
+        <name>Boss Door Prompt</name>
+        <trigger>3</trigger>
+        <trigger_action>0</trigger_action>
+        <trigger_timing>0</trigger_timing>
+        <trigger_turn>0</trigger_turn>
+        <data>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Eliza</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>201</Key>
+            <Value>
+              <Item>Actor at Loc</Item>
+              <Item>3</Item>
+              <Item>17</Item>
+              <Item>41</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchEliza1</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Wallace</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>205</Key>
+            <Value>
+              <Item>Actor at Loc</Item>
+              <Item>3</Item>
+              <Item>17</Item>
+              <Item>15</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchWallace1</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Other</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>203</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchOther1</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>204</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>2</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>113</Key>
+            <Value>
+              <Item>11</Item>
+              <Item>Tr3SwitchBg</Item>
+              <Item>Press Switch</Item>
+              <Item>Do Nothing</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Show text based on what the player chose</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Choice 1</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>201</Key>
+            <Value>
+              <Item>Operator</Item>
+              <Item>LastDialoguePrompt</Item>
+              <Item>==</Item>
+              <Item>1</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Eliza</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>201</Key>
+            <Value>
+              <Item>Actor at Loc</Item>
+              <Item>3</Item>
+              <Item>17</Item>
+              <Item>41</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchEliza2Switch</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Wallace</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>205</Key>
+            <Value>
+              <Item>Actor at Loc</Item>
+              <Item>3</Item>
+              <Item>17</Item>
+              <Item>15</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchWallace2Switch</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Other</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>203</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchOther2Switch</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>204</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Choice 2</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>203</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Eliza</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>201</Key>
+            <Value>
+              <Item>Actor at Loc</Item>
+              <Item>3</Item>
+              <Item>17</Item>
+              <Item>41</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchEliza2Nothing</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Wallace</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>205</Key>
+            <Value>
+              <Item>Actor at Loc</Item>
+              <Item>3</Item>
+              <Item>17</Item>
+              <Item>15</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchWallace2Nothing</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Other</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>203</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>1</Key>
+            <Value>
+              <Item>Chapter</Item>
+              <Item>Tr3SwitchOther2Nothing</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>204</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>204</Key>
+            <Value />
+          </Item>
+          <Item>
+            <Key>102</Key>
+            <Value>
+              <Item>Resume the end of the convo</Item>
+            </Value>
+          </Item>
+          <Item>
+            <Key>2</Key>
             <Value />
           </Item>
         </data>
