@@ -261,7 +261,7 @@
       <Key>Deacon</Key>
       <Value>
         <Name>Deacon</Name>
-        <Emotions>1</Emotions>
+        <Emotions>2</Emotions>
         <Pitch>90</Pitch>
         <EyesOffset>30 20</EyesOffset>
         <MouthOffset>30 36</MouthOffset>
